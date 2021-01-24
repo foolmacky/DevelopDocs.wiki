@@ -38,3 +38,52 @@ if which plenv > /dev/null; then evel "$(plenv init - zsh)"; fi
 brewで最新版がinstallできる。<br>
 updateする場合はbrew upgrade go
 * goのサイトにはmac用pkgも用意されているが、導入される場所がbrew版と異なる
+## ■LibreOffice for mac install
+## ■node.js install
+macの場合複数のnode.jsをnodebrewを使って管理することができます。
+```
+typescript-language-server をlanguage server としてinstallする
+R foolmacky > npm install -g typescript typescript-language-server
+/Users/foolmacky/.nodebrew/node/v14.5.0/bin/tsserver -> /Users/foolmacky/.nodebrew/node/v14.5.0/lib/node_modules/typescript/bin/tsserver
+/Users/foolmacky/.nodebrew/node/v14.5.0/bin/tsc -> /Users/foolmacky/.nodebrew/node/v14.5.0/lib/node_modules/typescript/bin/tsc
+/Users/foolmacky/.nodebrew/node/v14.5.0/bin/typescript-language-server -> /Users/foolmacky/.nodebrew/node/v14.5.0/lib/node_modules/typescript-language-server/lib/cli.js
++ typescript-language-server@0.4.0
++ typescript@3.9.6
+added 19 packages from 11 contributors in 4.407s
+```
+vimrcに設定を入れる<br>
+https://blog.micheam.com/2019/05/21/vim-lsp-setting-for-typescript/
+■rangerの設定にrust source fileをvimでopenする設定を入れる
+.config/ranger/rifile.conf
+# Define the "editor" for text files as first action
+mime ^text,  label editor = ${VISUAL:-$EDITOR} -- "$@"
+mime ^text,  label pager  = "$PAGER" -- "$@"
+!mime ^text, label editor, ext xml|json|csv|tex|py|pl|rb|js|sh|php|rs = ${VISUAL:-$EDITOR} -- "$@"
+!mime ^text, label pager,  ext xml|json|csv|tex|py|pl|rb|js|sh|php|rs = "$PAGER" -- "$@"
+
+## ■rust関連
+https://github.com/rust-lang/rls
+### Rustfmt fomatter
+### racer コード補完
+rlsはracerをstaticに使っているので、直接racerをinstallする必要はない<br>
+https://github.com/racer-rust/racer<br>
+https://github.com/racer-rust/vim-racer<br>
+Racer is used as a static library in RLS ということなのでRLSで使われていると思う<br>
+*基本的な手順はこの流れ
+https://rls.booyaa.wtf/#vim8<br>
+https://rls.booyaa.wtf/install/<br>
+https://github.com/racer-rust/racer#configuration
+* rustのpath設定を環境変数に設定しないと、動作しない
+### rls
+rustのsource codeをダウンロード<br>
+rustup component add rls rust-analysis rust-src
+
+
+非同期でのソースチェックなどは、ソース配置がcargoコマンドで設定したプロジェクトになっていないと、動作しない
+適当なディレクトリにsourceをかいてrustcでビルドできるが、
+その状態の場合、vimの構文チェックなどは、動作しない
+
+RUSTI
+
+debugging for rust
+https://rustc-dev-guide.rust-lang.org/compiler-debugging.html
