@@ -70,7 +70,7 @@ rlsはracerをstaticに使っているので、直接racerをinstallする必要
 https://github.com/racer-rust/racer<br>
 https://github.com/racer-rust/vim-racer<br>
 Racer is used as a static library in RLS ということなのでRLSで使われていると思う<br>
-*基本的な手順はこの流れ
+* 基本的な手順はこの流れ
 https://rls.booyaa.wtf/#vim8<br>
 https://rls.booyaa.wtf/install/<br>
 https://github.com/racer-rust/racer#configuration
