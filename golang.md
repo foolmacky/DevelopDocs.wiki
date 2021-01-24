@@ -76,9 +76,7 @@ expectをAnyArgにして、実際のexecをsql.Outで与えれば、マッチン
 ### 方向性
 * expectのパラメータはsql.OutをAnyArgに置換
 * argを複製してdriver
-
-
-
+```
 2020/07/25 02:49:39 error : ExecQuery 'insert into hoge', arguments do not match: matcher main.MockOut could not match 2 argument driver.NamedValue - {Name:out Ordinal:3 Value:{_Named_Fields_Required:{} Dest:10 In:false}}
 
 
@@ -106,18 +104,18 @@ expectをAnyArgにして、実際のexecをsql.Outで与えれば、マッチン
 		}
 			//macher : expectで入れた値
 			//v : 実際のexecで入ってくる値
+```
+### Match関数がやるべきこと
+* trueをリターンする
+* Execで与えられたparameterをResultOutで与えられた値で置換する
 
-Match関数がやるべきこと
-trueをリターンする
-Execで与えられたparameterをResultOutで与えられた値で置換する
-
-vはexecで与えられた値
-matcherはResultOutで与えられているparamをArgument(interface)型に変換したもの
-それによってMatch関数がcallされる
-どの値に変換すべきかは、予めmatcherは知っていることができる
-
-変化させる値は、exec時に与えられるSql.OutのDest: *pointer の実体側
-sql.OutのDestはpointerで格納されている
-
-MockOutの自動生成
+vはexecで与えられた値<b>
+matcherはResultOutで与えられているparamをArgument(interface)型に変換したもの<br>
+それによってMatch関数がcallされる<br>
+どの値に変換すべきかは、予めmatcherは知っていることができる<br>
+変化させる値は、exec時に与えられるSql.OutのDest: *pointer の実体側<br>
+sql.OutのDestはpointerで格納されている<br>
+### MockOutの自動生成
+```
 		{Name: "out", Value: MockOut{Dest: 20, In: true, Pmatch: true}},
+```
