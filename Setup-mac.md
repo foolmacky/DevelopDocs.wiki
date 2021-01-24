@@ -1,7 +1,29 @@
 ## ■iTerm2を入れる
 普通にダウンロードして、導入。<br>
 color設定、右クリックにpaste設定
+## 現在の.zshrc
+```
+export PATH=$HOME/.nodebrew/current/bin:$HOME/.cargo/bin:$HOME/go/bin:$PATH
+export RUSTC_ROOT="$(rustc --print sysroot)"
+export RUST_SRC_PATH="${RUSTC_ROOT}/lib/rustlib/src/rust/src"
 
+PROMPT="%B%F{051}%n > %f%b"
+[ -n "$RANGER_LEVEL" ] && PROMPT="%B%F{red}R $PROMPT"
+ranger() {
+	if [ -z "$RANGER_LEVEL" ]; then
+		/usr/local/bin/ranger "$@"
+	fi
+}
+
+alias rng=ranger
+alias ls='ls -G'
+
+bindkey -v
+bindkey '^P' history-beginning-search-backward
+bindkey '^N' history-beginning-search-forward
+
+if which plenv > /dev/null; then evel "$(plenv init - zsh)"; fi
+```
 ## ■karabinerElement
 ダウンロードして導入<br>
 設定はcaps lock -> 左ctrl<br>
