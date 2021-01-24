@@ -34,6 +34,9 @@ if which plenv > /dev/null; then evel "$(plenv init - zsh)"; fi
 ```
 ## ■shiftIt
 インストール、keyバインディング設定
+## ■mac os big surの導入されているappとの互換性
+karabinar-element ver13で対応済み<br>
+shiftitは現行バージョンで動作するようだ
 ## ■golang
 brewで最新版がinstallできる。<br>
 updateする場合はbrew upgrade go
