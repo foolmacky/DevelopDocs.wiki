@@ -32,3 +32,5 @@ bindkey '^N' history-beginning-search-forward
 
 if which plenv > /dev/null; then evel "$(plenv init - zsh)"; fi
 ```
+## ■shiftIt
+インストール、keyバインディング設定
