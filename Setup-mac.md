@@ -34,3 +34,7 @@ if which plenv > /dev/null; then evel "$(plenv init - zsh)"; fi
 ```
 ## ■shiftIt
 インストール、keyバインディング設定
+## ■golang
+brewで最新版がinstallできる。<br>
+updateする場合はbrew upgrade go
+* goのサイトにはmac用pkgも用意されているが、導入される場所がbrew版と異なる
