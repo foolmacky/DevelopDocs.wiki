@@ -109,7 +109,7 @@ expectをAnyArgにして、実際のexecをsql.Outで与えれば、マッチン
 * trueをリターンする
 * Execで与えられたparameterをResultOutで与えられた値で置換する
 
-vはexecで与えられた値<b>
+vはexecで与えられた値<br>
 matcherはResultOutで与えられているparamをArgument(interface)型に変換したもの<br>
 それによってMatch関数がcallされる<br>
 どの値に変換すべきかは、予めmatcherは知っていることができる<br>
