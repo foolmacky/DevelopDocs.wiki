@@ -50,12 +50,12 @@ expectをAnyArgにして、実際のexecをsql.Outで与えれば、マッチン
 あとは内部でparamを強制的に書き換える
 ```
 	args := []sql.NamedArg{
-		{Name: "name", Value: "masaimai"},
+		{Name: "name", Value: "foolmacky"},
 		{Name: "age", Value: 50},
 		{Name: "out", Value: sqlmock.AnyArg()},
 	}
 	args0 := []sql.NamedArg{
-		{Name: "name", Value: "masaimai"},
+		{Name: "name", Value: "foolmacky"},
 		{Name: "age", Value: 50},
 		{Name: "out", Value: sql.Out{Dest: 10}},
 	}
@@ -63,12 +63,12 @@ expectをAnyArgにして、実際のexecをsql.Outで与えれば、マッチン
 このパターンはだめ
 ```
 	args := []sql.NamedArg{
-		{Name: "name", Value: "masaimai"},
+		{Name: "name", Value: "foolmacky"},
 		{Name: "age", Value: 50},
 		{Name: "out", Value: sql.Out{Dest: sqlmock.AnyArg()}},
 	}
 	args0 := []sql.NamedArg{
-		{Name: "name", Value: "masaimai"},
+		{Name: "name", Value: "foolmacky"},
 		{Name: "age", Value: 50},
 		{Name: "out", Value: sql.Out{Dest: 10}},
 	}
@@ -81,13 +81,13 @@ expectをAnyArgにして、実際のexecをsql.Outで与えれば、マッチン
 
 
 	args := []sql.NamedArg{
-		{Name: "name", Value: "masaimai"},
+		{Name: "name", Value: "foolmacky"},
 		{Name: "age", Value: 50},
 		{Name: "out", Value: MockOut{Out: sql.Out{Dest: 20}}},
 		//		{Name: "out", Value: sql.Out{Dest: sqlmock.AnyArg()}},
 	}
 	args0 := []sql.NamedArg{
-		{Name: "name", Value: "masaimai"},
+		{Name: "name", Value: "foolmacky"},
 		{Name: "age", Value: 50},
 		{Name: "out", Value: sql.Out{Dest: 10}},
 	}
