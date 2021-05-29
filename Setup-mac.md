@@ -24,6 +24,10 @@ bindkey '^N' history-beginning-search-forward
 
 if which plenv > /dev/null; then evel "$(plenv init - zsh)"; fi
 ```
+iTermを最初に起動したときに常に日本語入力がONになってしまうのを英数キーをスクリプト入力して防ぐ。環境設定のprofile/Send text at startに以下のスクリプトを入れる
+```
+osascript -e 'tell application "System Events" to key code 102'
+```
 ## ■karabinerElement
 ダウンロードして導入<br>
 設定はcaps lock -> 左ctrl<br>
