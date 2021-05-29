@@ -35,7 +35,11 @@ osascript -e 'tell application "System Events" to key code 102'
 サイトからテンプレートを導入してctrl+{ -> ESC
 
 ## ■symantec norton
-ライセンスを拡張更新(無料)して、インストール
+ライセンスを拡張更新(無料)して、インストール<br>
+safariのpluginも導入した
+
+## ■fire fox
+firefoxが好きだったのだが、BigSurにアップしてからブラウザを使っているときに度々ハングアップするようになったので、safariに切り替えようと思う
 
 ## ■ranger
 sourceからinstall<br>
