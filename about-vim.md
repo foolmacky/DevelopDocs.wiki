@@ -12,6 +12,10 @@ vimはそれぞれの用途と好みに合わせてカストマイズして使�
 * 開発者として必要なLanguageServer、及びそのclientの設定を記述<br>
 * 開発をサポートするpluginのカストマイズ設定の追加
 
+## ■cui版vimをmac上でアプリのように起動する
+* https://qiita.com/evistream/items/fbda12bbc1742dcb3bdb<br>
+* apple-scriptとして設定し、アイコンも設定
+
 ## ■vim setup
 https://www.vim.org/<br>
 sourceから最新版をmake , make installで入れる<br>
