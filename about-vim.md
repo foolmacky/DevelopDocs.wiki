@@ -9,7 +9,8 @@ vimはそれぞれの用途と好みに合わせてカストマイズして使�
 * エディターのキーアサインの変更、設定を「nnormap」「onormap」記述で行う<br>
 * 表示職の設定、カーソルの色設定などを記述<br>
 * plugin管理ツールの設定をし、.vimrcファイルに読み込むべきpluginの設定を記述<br>
-* 開発者として必要なLanguageServer、及びそのclientの設定を記述
+* 開発者として必要なLanguageServer、及びそのclientの設定を記述<br>
+* 開発をサポートするpluginのカストマイズ設定の追加
 
 ## ■vim setup
 https://www.vim.org/<br>
