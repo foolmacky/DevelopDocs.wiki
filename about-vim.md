@@ -14,7 +14,22 @@ vimはそれぞれの用途と好みに合わせてカストマイズして使�
 
 ## ■cui版vimをmac上でアプリのように起動する
 * https://qiita.com/evistream/items/fbda12bbc1742dcb3bdb<br>
-* apple-scriptとして設定し、アイコンも設定
+* apple-scriptとして設定し、アイコンも設定(アイコンは画像自体を開いてコピー&情報を表示でアイコンを選択して貼り付け)<br>
+```
+on run{input}
+    if input is {} then
+        set cmd to "vim"
+    else
+        set the_path to POSIX path of input
+        set cmd to "vim " & quoted form of the_path
+    end if
+
+    tell application "iTerm"
+        activate
+        create window with profile "Vim Launcher Profile" command cmd
+    end tell
+end run
+```
 
 ## ■vim setup
 https://www.vim.org/<br>
