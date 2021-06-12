@@ -219,3 +219,6 @@ filetype plugin on
 
 nmap <Esc><Esc> :nohlsearch<CR><Esc>
 ```
+## ■Multi画面の操作コマンド
+* cursorの画面移動 左画面へ:\<C-w\>h 同様に j, k, l
+* 画面自体を移動する 縦分割して左に:\<C-w\>H 同様に J, K, L
