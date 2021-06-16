@@ -43,7 +43,8 @@ osascript -e 'tell application "System Events" to key code 102'
 safariのpluginも導入した
 
 ## ■fire fox
-firefoxが好きだったのだが、BigSurにアップしてからブラウザを使っているときに度々ハングアップするようになったので、safariに切り替えようと思う
+firefoxが好きだったのだが、BigSurにアップしてからブラウザを使っているときに度々ハングアップするようになったので、safariに切り替えようと思う<br>
+その後FFもアップして安定したので、また戻した
 
 ## ■ranger
 sourceからinstall<br>
