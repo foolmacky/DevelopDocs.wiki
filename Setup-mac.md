@@ -68,7 +68,9 @@ bindkey '^N' history-beginning-search-forward
 if which plenv > /dev/null; then evel "$(plenv init - zsh)"; fi
 ```
 ## ■shiftIt
-インストール、keyバインディング設定
+インストール、keyバインディング設定<br>
+* cmd+1 - 4, 0(center), l(fullscreen)
+
 ## ■mac os big surの導入されているappとの互換性
 karabinar-element ver13で対応済み<br>
 shiftitは現行バージョンで動作するようだ
