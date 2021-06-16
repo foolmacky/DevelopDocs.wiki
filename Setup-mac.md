@@ -1,3 +1,7 @@
+## ■homebrewについて
+macにOSSをインストールする場合、gitから取得してmakeする場合とhomebrewを使う場合があるが、同じソフトウエアでも両者は導入先や管理が異なっている。<br>
+なので、homebrewを使って入れたものはupdateもhomebrewを使うなど、混在させ無いほうがいい。
+
 ## ■iTerm2を入れる
 普通にダウンロードして、導入。<br>
 color設定、右クリックにpaste設定
