@@ -34,7 +34,7 @@ end run
 ## ■vim setup
 https://www.vim.org/<br>
 sourceから最新版をmake , sudo make installで入れる<br>
-詳細はREADMEdoc/* src/INSTALL を参照のこと
+詳細はREADMEdoc/* src/INSTALL を参照のこと<br>
 cui版でありながら、普通にマウスも使える。gvimはいらないかもしれない。
 
 ### vim-plug
