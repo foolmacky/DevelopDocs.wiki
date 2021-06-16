@@ -35,7 +35,25 @@ end run
 https://www.vim.org/<br>
 sourceから最新版をmake , sudo make installで入れる<br>
 詳細はREADMEdoc/* src/INSTALL を参照のこと<br>
-cui版でありながら、普通にマウスも使える。gvimはいらないかもしれない。
+cui版でありながら、普通にマウスも使える。gvimはいらないかもしれない。<br>
+macでcompileする際には make, make test, sudo make installで入れるが、make testでエラーが出るかもしれない
+```
+glibtool: command not found
+```
+glibtoolはhomebrewを使っていれるのが楽だ。vimのINSTALL.macにstack-overflowで検索しろ、と書いてあるのは笑った
+```
+glibtool is "GNU Libtool". It is typically installed as libtool on most systems, 
+but because macOS has its own libtool that has completely different functionality, 
+it is usually installed as glibtool on macOS.
+
+If you can't directly use homebrew to install it, 
+you can duplicate the steps in its recipe, 
+which you can find here: https://github.com/Homebrew/homebrew-core/blob/master/Formula/libtool.rb
+
+For the sake of keeping this answer "working" even if homebrew goes away, 
+the homepage for libtool is https://www.gnu.org/software/libtool/ 
+and you can follow the instructions there for information on how to build and install it.
+```
 
 ### vim-plug
 vim ver.8からは標準のplugin機能が、実装されたものの、多くのプラグインがこれを使うので、入れる
