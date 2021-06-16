@@ -54,6 +54,9 @@ For the sake of keeping this answer "working" even if homebrew goes away,
 the homepage for libtool is https://www.gnu.org/software/libtool/ 
 and you can follow the instructions there for information on how to build and install it.
 ```
+```
+brew install libtool
+```
 
 ### vim-plug
 vim ver.8からは標準のplugin機能が、実装されたものの、多くのプラグインがこれを使うので、入れる
