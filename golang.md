@@ -1,5 +1,13 @@
 ## ■expert GO
 https://www.slideshare.net/takuyaueda967/go-77689475
+## ■go modulesの周辺
+正規バージョンではなく、特定のコミットを使いたい場合の指定について
+* 特定のコミット指定をgo.modに記入するのは面倒くさい。その場合はgo getでコミットhashタグを指定して取得するとgo.modを自動で更新してくれる
+```
+go get \<リポジトリ\>@\<hashタグ\>
+```
+* versionタグを付与していないパッケージの場合 go.modの記載ver.は通常v0.0.0-TIMESTAMP-hashだが、途中までver.タグが付与されていると必ずしもそうではない。go getしてgoに書き換えてもらうのが良い。
+
 ## ■go-sqlmock proc outparam対応
 何をしたいのか？
 * mockに対して、期待するAction, 期待されるParam0がセットされる
