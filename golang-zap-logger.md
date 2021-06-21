@@ -23,4 +23,14 @@ func(lb *lockedBuff) Sync() error {
     lb.Unlock()
     return err
 }
+
+//このstructを使う
+lb := newLockedBuff(buf)
+w := zapcore.NewMultiWriteSyncer(os.Stdout, lb)
+c := zapcore.NewCore(
+    zapcore.NewConsoleEncoder(cfg),
+    zapcore.AddSync(writer),
+    cfglevel,
+)
+   :
 ```
