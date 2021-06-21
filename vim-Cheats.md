@@ -21,3 +21,7 @@
 * a or iを打つと、もとのterminal画面に戻る
 * bufferを取り込んだvimで \:q するとterminal画面自体が閉じるが、bufferを編集したりしているとterminal&bufferとして残り、vimを終了できない
 * 通常はterminal画面でexitするほうがいい。
+
+## ■bufferの扱い
+* \:ls 現在のbufferのリストを得る<br>
+* sb \<buffer NO.\> 画面分割してbufferを表示
