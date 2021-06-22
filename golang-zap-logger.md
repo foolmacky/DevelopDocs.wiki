@@ -1,5 +1,5 @@
 ## ■zap loggerでテストなどの際に複数のgoroutineからエラーをbufferに出力する
-* bytes.BufferにWriteをかけたいと思うが、bytes.Bufferはconcurrent safeではないので、独自にlock制御を実装する必要がある
+* bytes.BufferにWriteをかけたいと思うが、bytes.Bufferはconcurrent safeではないので、複数のgoroutineから出力する場合などは、独自にlock制御を実装する必要がある
 ```
 type lockBuff struct {
     sync.Mutex
