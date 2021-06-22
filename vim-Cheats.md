@@ -25,3 +25,6 @@
 ## ■bufferの扱い
 * \:ls 現在のbufferのリストを得る<br>
 * sb \<buffer NO.\> 画面分割してbufferを表示
+
+## ■word選択範囲の書き直し
+* つい viwc とやってしまいがちだが、これは無駄だ。ciwc が正しい。 y についても同様
