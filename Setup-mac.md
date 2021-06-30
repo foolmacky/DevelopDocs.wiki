@@ -67,6 +67,15 @@ bindkey '^N' history-beginning-search-forward
 
 if which plenv > /dev/null; then evel "$(plenv init - zsh)"; fi
 ```
+* rangerで予めEditorに紐付いていない拡張子のファイルは設定に追加することができる
+```
+~/.confing/ranger/rifle.confがない場合は、以下のコマンドを打つと、defaultの設定ファイルがコピーされるので、エントリを追記する
+ranger --copy-config=rifle
+```
+* 設定は上の方の記述が優先されるので、「# Define the editor for non-text files + pager as last action」より上に、期待する設定を追加
+```
+ext mod = $EDITOR --"$@"
+```
 ## ■shiftIt
 インストール、keyバインディング設定<br>
 * cmd+1 - 4, 0(center), l(fullscreen)
