@@ -67,9 +67,9 @@ bindkey '^N' history-beginning-search-forward
 
 if which plenv > /dev/null; then evel "$(plenv init - zsh)"; fi
 ```
-* rangerで予めEditorに紐付いていない拡張子のファイルは設定に追加することができる
+* rangerで予めEditorに紐付いていない拡張子のファイルは設定に追加することができる<br>
+  ~/.confing/ranger/rifle.confがない場合は、以下のコマンドを打つと、defaultの設定ファイルがコピーされるので、エントリを追記する
 ```
-~/.confing/ranger/rifle.confがない場合は、以下のコマンドを打つと、defaultの設定ファイルがコピーされるので、エントリを追記する
 ranger --copy-config=rifle
 ```
 * 設定は上の方の記述が優先されるので、「# Define the editor for non-text files + pager as last action」より上に、期待する設定を追加
