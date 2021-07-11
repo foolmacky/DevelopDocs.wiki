@@ -8,6 +8,7 @@
 * セットアップの動画を視聴してG-コネクタについて理解（地味に素晴らしい）
 ## ■SSDの認識について
 * コジコジさんが設定の動画を上げているので、慌てないように視聴<br>
+https://www.youtube.com/watch?v=lBPkddZVmEc<br>
 ちゃんと認識されない場合はdiskpartコマンドを使う<br>
 セットアップ画面で\[shift\]+\[F10\]でプロンプトが立ち上がる<br>
 https://ryskosn.hatenadiary.com/entry/20130606/1370530393
