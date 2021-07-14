@@ -1,6 +1,12 @@
 ## ■Oracle Instant Clientの導入
+* https://www.oracle.com/jp/database/technologies/instant-client/macos-intel-x86-downloads.html<br>
+x86とPPCに分かれている。M1用はまだない
 * 同じversionのbase package, sqlplusなどは、ドキュメントの通りinstallスクリプトを実行すると~/Download以下の同一ディレクトリに一旦展開される
 * そのままだとイマイチなので、自分は/Library/Oracle ディレクトリを作成して、その配下に移動
 * PATHをそのディレクトリに通しておく
 ## ■rlwrapパッケージの導入
-* rlwrapを
+* brew install rlwrap
+* sqlplusコマンドをrlwrapでwrapする
+## ■Oracleの接続設定ファイルの作成,環境変数の設定
+* tnsnames.oraの配置
+* TNS_ADMINなどの環境変数の設定
