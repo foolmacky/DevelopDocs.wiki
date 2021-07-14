@@ -6,7 +6,7 @@ x86とPPCに分かれている。M1用はまだない
 * PATHをそのディレクトリに通しておく
 ## ■rlwrapパッケージの導入
 * brew install rlwrap
-* sqlplusコマンドをrlwrapでwrapする
+* sqlplusコマンドをrlwrapでwrapする。プロンプトに色を付けられる
 ## ■Oracleの接続設定ファイルの作成,環境変数の設定
 * tnsnames.oraの配置
 * TNS_ADMINなどの環境変数の設定
