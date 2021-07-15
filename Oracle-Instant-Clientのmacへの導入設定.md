@@ -15,6 +15,7 @@ alias sql='rlwrap -p"BLUE" sqlplus'
 * TNS_ADMINなどの環境変数の設定
 * login後のプロンプトの設定
 ```
+-- 実際に接続したホスト名をプロンプトに表示
 column define_servername new_value _SERVER_HOST noprint
 SELECT SYS_CONTEXT('USERENV','SERVER_HOST') define_servername from dual;
 set sqlprompt "_SERVER_HOST > "
