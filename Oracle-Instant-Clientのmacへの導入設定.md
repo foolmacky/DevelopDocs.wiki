@@ -7,6 +7,15 @@ x86とPPCに分かれている。M1用はまだない
 ## ■rlwrapパッケージの導入
 * brew install rlwrap
 * sqlplusコマンドをrlwrapでwrapする。プロンプトに色を付けられる
+```
+alias sql='rlwrap -p"BLUE" sqlplus'
+```
 ## ■Oracleの接続設定ファイルの作成,環境変数の設定
 * tnsnames.oraの配置
 * TNS_ADMINなどの環境変数の設定
+* login後のプロンプトの設定
+```
+column define_servername new_value _SERVER_HOST noprint
+SELECT SYS_CONTEXT('USERENV','SERVER_HOST') define_servername from dual;
+set sqlprompt "_SERVER_HOST > "
+```
