@@ -134,4 +134,5 @@ debugging for rust<br>
 https://rustc-dev-guide.rust-lang.org/compiler-debugging.html
 
 ## ■その他
-* nortonのアップデートとかを実行すると、ネットワークが何故か不安定になる。再起動しないと解消されない
+* nortonのアップデートとかを実行すると、ネットワークが何故か不安定になる。再起動しないと解消されない<br>
+* 他にも、特にnortonのアップデートが実施されたあとでvpnのプロセスがやたらCPUを食った状態になってファンが強烈に回ったりする
