@@ -17,3 +17,8 @@ https://ryskosn.hatenadiary.com/entry/20130606/1370530393
 * UEFI BIOS
 * TMP2.0の設定をBIOSから行う
 * Secure Boot の設定をBIOSから行う
+## ■softwareライセンス,データの移行確認
+* mail
+* security(anti virus)
+* office
+* editor
