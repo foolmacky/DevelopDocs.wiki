@@ -18,7 +18,10 @@ https://ryskosn.hatenadiary.com/entry/20130606/1370530393
 * TMP2.0の設定をBIOSから行う
 * Secure Boot の設定をBIOSから行う
 ## ■softwareライセンス,データの移行確認
-* mail
+* mail<br>
+今回メーラをthunderbirdに切り替えた
 * security(anti virus)
 * office
 * editor
+* norton security
+* キーアサインカストマイズ
