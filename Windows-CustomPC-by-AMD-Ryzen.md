@@ -37,4 +37,6 @@ https://forest.watch.impress.co.jp/library/software/changekey/
 変換中　Ctrl + Space IMEを無効化<br>
 windowsのコピー、貼り付けは Ctrl + c, Ctrl + v また、削除は Ctrl + xとかなので、これでmacとアサインがおなじになる
 * マウスのホイールのスクロールの向きを逆にしてmacに合わせる<br>
-registryを書き換えるしかない
+registryを書き換えるしかない<br>
+デバイスマネージャーで、マウスのプロパティを見て、HIDを確認する（イベントタブとかに出ている）<br>
+regeditを開いて、HKEY_LOCAL_MACHINE > SYSTEM > CurrentControlSet > Enum > HID > <mouseのHID> > <わからないNO> > DeviceParameters > FlipFlopWheelの値を1に変更する
