@@ -20,8 +20,20 @@ https://ryskosn.hatenadiary.com/entry/20130606/1370530393
 ## ■softwareライセンス,データの移行確認
 * mail<br>
 今回メーラをthunderbirdに切り替えた
-* security(anti virus)
+* security(anti virus)<br>
+nortonのサイトにアクセス、ログインして新しいPCにインストール、旧PCの設定を削除する
+* FireFox<br>
+設定自体はFireFoxにログインすることで同期することができる。<br>
+bookmark barの表示設定を「常に表示」に変更する
 * office
 * editor
-* norton security
-* キーアサインカストマイズ
+## ■keyアサインのカストマイズ
+* windowsとmacの使用感をあわせるために「ChangeKey」を使ってHappyHackingのスペースバーの左右のcmdキーをctrlキーに再設定する
+* googel日本語入力をインストールし、キー設定のMS-IMEの設定にIMEを制御する４つのキーアサインを追加<br>
+直接入力 Ctrl + Space IMEを有効化<br>
+入力文字なし Ctrl + Space IMEを無効化<br>
+変換前入力中　Ctrl + Space IMEを無効化<br>
+変換中　Ctrl + Space IMEを無効化<br>
+windowsのコピー、貼り付けは Ctrl + c, Ctrl + v また、削除は Ctrl + xとかなので、これでmacとアサインがおなじになる
+* マウスのホイールのスクロールの向きを逆にしてmacに合わせる<br>
+registryを書き換えるしかない
