@@ -24,7 +24,8 @@ https://ryskosn.hatenadiary.com/entry/20130606/1370530393
 * mail<br>
 今回メーラをthunderbirdに切り替えた
 * security(anti virus)<br>
-nortonのサイトにアクセス、ログインして新しいPCにインストール、旧PCの設定を削除する
+nortonのサイトにアクセス、ログインして新しいPCにインストール、旧PCの設定を削除する<br>
+nortonのライセンスは3台まで可能
 * FireFox<br>
 設定自体はFireFoxにログインすることで同期することができる。<br>
 bookmark barの表示設定を「常に表示」に変更する
