@@ -28,7 +28,8 @@ bookmark barの表示設定を「常に表示」に変更する
 * office
 * editor
 ## ■keyアサインのカストマイズ
-* windowsとmacの使用感をあわせるために「ChangeKey」を使ってHappyHackingのスペースバーの左右のcmdキーをctrlキーに再設定する
+* windowsとmacの使用感をあわせるために「ChangeKey」を使ってHappyHackingのスペースバーの左右のcmdキーをctrlキーに再設定する<br>
+https://forest.watch.impress.co.jp/library/software/changekey/
 * googel日本語入力をインストールし、キー設定のMS-IMEの設定にIMEを制御する４つのキーアサインを追加<br>
 直接入力 Ctrl + Space IMEを有効化<br>
 入力文字なし Ctrl + Space IMEを無効化<br>
