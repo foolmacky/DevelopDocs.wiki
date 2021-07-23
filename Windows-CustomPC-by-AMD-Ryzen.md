@@ -1,3 +1,6 @@
+## ■元のPCのデータのusbメモリへのバックアップ
+* ドキュメント類全部
+* 一旦thunderbirdにメール移行し、そのデータをバックアップ
 ## ■WindowsPC自作機をセットアップ
 * mother: GIGABYTE B550 Aorus PRO AX
 * CPU: AMD Ryzen 5600X
