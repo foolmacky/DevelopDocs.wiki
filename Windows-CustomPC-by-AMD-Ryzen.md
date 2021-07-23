@@ -26,7 +26,7 @@ nortonのサイトにアクセス、ログインして新しいPCにインスト
 設定自体はFireFoxにログインすることで同期することができる。<br>
 bookmark barの表示設定を「常に表示」に変更する
 * office
-* editor
+* hidemaru editor
 ## ■keyアサインのカストマイズ
 * windowsとmacの使用感をあわせるために「ChangeKey」を使ってHappyHackingのスペースバーの左右のcmdキーをctrlキーに再設定する<br>
 https://forest.watch.impress.co.jp/library/software/changekey/
