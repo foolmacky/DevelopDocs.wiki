@@ -16,10 +16,14 @@ https://www.youtube.com/watch?v=lBPkddZVmEc<br>
 セットアップ画面で\[shift\]+\[F10\]でプロンプトが立ち上がる<br>
 https://ryskosn.hatenadiary.com/entry/20130606/1370530393
 * SSDをGPTフォーマットにする
+## ■ハードウエアのセットアップ
+* CPUのグリスを塗りすぎないように。中央に米粒くらいでOK
+* ビデオカードの電源を接続するのを忘れないように。今回最初忘れて起動しなくて焦った
 ## ■Windows11 ready状態にセットアップする
-* UEFI BIOS
+* UEFI BIOS（現在ではデフォルトでそうなると思う）
 * TMP2.0の設定をBIOSから行う
-* Secure Boot の設定をBIOSから行う
+* Secure Boot の設定をBIOSから行う（必要があれば）
+* 結果以前公開されていたWinows11 ready確認アプリケーションで「install可」となった
 ## ■softwareライセンス,データの移行確認
 * mail<br>
 今回メーラをthunderbirdに切り替えた
