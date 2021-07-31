@@ -29,7 +29,8 @@ https://ryskosn.hatenadiary.com/entry/20130606/1370530393
 今回メーラをthunderbirdに切り替えた
 * security(anti virus)<br>
 nortonのサイトにアクセス、ログインして新しいPCにインストール、旧PCの設定を削除する<br>
-nortonのライセンスは3台まで可能
+nortonのライセンスは3台まで可能<br>
+norton anti virusのライセンスがそのまま残っていたので、画面からは自動延長をキャンセルできないため、サポートにチャットでキャンセルを依頼した
 * FireFox<br>
 設定自体はFireFoxにログインすることで同期することができる。<br>
 bookmark barの表示設定を「常に表示」に変更する
