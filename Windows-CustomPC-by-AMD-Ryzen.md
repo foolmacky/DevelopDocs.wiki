@@ -35,6 +35,7 @@ nortonのライセンスは3台まで可能
 bookmark barの表示設定を「常に表示」に変更する
 * office
 * hidemaru editor
+* PowerPointだけはMicrosoftStoreからライセンス購入した
 ## ■keyアサインのカストマイズ
 * windowsとmacの使用感をあわせるために「ChangeKey」を使ってHappyHackingのスペースバーの左右のcmdキーをctrlキーに再設定する<br>
 https://forest.watch.impress.co.jp/library/software/changekey/
