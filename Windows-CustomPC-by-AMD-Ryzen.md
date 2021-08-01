@@ -24,6 +24,7 @@ https://ryskosn.hatenadiary.com/entry/20130606/1370530393
 * TMP2.0の設定をBIOSから行う
 * Secure Boot の設定をBIOSから行う（必要があれば）
 * 結果以前公開されていたWinows11 ready確認アプリケーションで「install可」となった
+* 今回から「microsoft accountを使ってPCにログインする」形態になった。なので、ログインパスワードはPINという秘密鍵の認証パスワードになる
 ## ■softwareライセンス,データの移行確認
 * mail<br>
 今回メーラをthunderbirdに切り替えた
