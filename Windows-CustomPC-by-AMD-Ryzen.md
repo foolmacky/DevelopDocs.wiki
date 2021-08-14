@@ -51,6 +51,7 @@ windowsのコピー、貼り付けは Ctrl + c, Ctrl + v また、削除は Ctrl
 registryを書き換えるしかない<br>
 デバイスマネージャーで、マウスのプロパティを見て、HIDを確認する（イベントタブとかに出ている）<br>
 regeditを開いて、HKEY_LOCAL_MACHINE > SYSTEM > CurrentControlSet > Enum > HID > <mouseのHID> > <わからないNO> > DeviceParameters > FlipFlopWheelの値を1に変更する
+* マウスポインタの色を黒塗り白縁取りに変更：macと同じ様になる。Iビームが細くて見ずらいので、太いものに変更
 ## ■更新結果
 * 非常にパフォーマンス改善がされた。
 * HDDがなくなったことで、PCが非常に静かになった
