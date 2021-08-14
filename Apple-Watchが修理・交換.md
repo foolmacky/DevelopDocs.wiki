@@ -30,4 +30,5 @@
 * network環境が悪いとすぐにエラーになる。
 * 結局自宅でしか成功しないので、自宅でチャージしよう
 * apple watchに入っているPASMOの場合、iPhoneのapple watchアプリのapple payからPASMOアプリに遷移する感じでチャージするとうまくいくかも
+* iPnoeのPASMOとwatchのPASMOはそれぞれ別になるので、気をつける
 * PASMOアプリのパスワードを求められることもあるので、いずれにせよ自宅でやっておいたほうが良い
