@@ -72,7 +72,8 @@ https://github.com/prabirshrestha/vim-lsp
 ### go-pls
 vimのgolang langage server<br>
 GO111MODULE=on go get golang.org/x/tools/gopls@latest<br>
-https://github.com/golang/tools/blob/master/gopls/README.md
+https://github.com/golang/tools/blob/master/gopls/README.md<br>
+* goplsにはPATHを通していないと起動できないので、shellの設定に入れる
 
 ### govim(not vim-go)
 vimのlanguage server clientを使ってgolangをハンドリングするplugin<br>
