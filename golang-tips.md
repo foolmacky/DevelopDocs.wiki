@@ -15,3 +15,12 @@ https://www.slideshare.net/takuyaueda967/go-77689475
 go get \<リポジトリ\>@\<hashタグ\>
 ```
 * versionタグを付与していないパッケージの場合 go.modの記載ver.は通常v0.0.0-TIMESTAMP-hashだが、途中までver.タグが付与されていると必ずしもそうではない。go getしてgoに書き換えてもらうのが良い。
+
+## go buildの周辺
+* 利用しているライブラリがリポジトリ移動した場合のエラー
+```
+module declared its path as < new repository>
+   but was requires as < old repository>
+```
+* 参照しているソース自体、タグを含めて新しいリポジトリに移動していたとしても、そのタグが保持しているgo.modに古いリポジトリが設定されているとこのエラーが出る
+* 使うバージョンをgo.modも新しいリポジトリを指しているものに更新する
