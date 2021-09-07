@@ -48,6 +48,9 @@ firefoxが好きだったのだが、BigSurにアップしてからブラウザ�
 
 ## ■ranger
 sourceからinstall<br>
+```
+git clone https:github.com/ranger/ranger.git
+```
 .zshrcに設定を入れる
 ```
 PROMPT="%B%F{051}%n > %f%b"
