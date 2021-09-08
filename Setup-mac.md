@@ -79,6 +79,19 @@ ranger --copy-config=rifle
 ```
 ext mod = $EDITOR --"$@"
 ```
+rangerはpythonのプログラムだが、macOSのpythonは2.7, developer toolをインストールすることでv3.8が別ディレクトリに導入される<br>
+rangerの起動スクリプト(\/usr\/local\/bin\/ranger)は developer toolの3.8を直接冒頭で指定して実行する形になっているが、ranger本体のライブラリの場所はdevelopper toolとことなっているため、import rangerでエラーが発生する<br>
+python3.8がどこをライブラリのimportパスに指定しているか調べて、ranger本体のディレクトリのsimbolic linkをそこに作成する
+```
+#!/Library/Developer/CommandLineTools/usr/bin/phthon3
+import sys
+print(sys.version)
+print(sys.path)
+
+#このスクリプトで表示されるpathのsite-packagesディレクトリの下にlinkを作成
+#ranger本体の場所
+/usr/local/lib/python3.8/site-packages/ranger
+```
 ## ■shiftIt
 インストール、keyバインディング設定<br>
 * cmd+1 - 4, 0(center), l(fullscreen)
