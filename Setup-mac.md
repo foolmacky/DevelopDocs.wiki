@@ -149,6 +149,13 @@ rustup component add rls rust-analysis rust-src<br>
 debugging for rust<br>
 https://rustc-dev-guide.rust-lang.org/compiler-debugging.html
 
+## ■ダウンロードしたプログラムなどを実行しようとすると、アラートダイアログが出て実行できない
+* すべてのプログラムの実行を許可するオプションは、「セキュリティーとプライバシー」設定に出ていないが、以下のコマンドを打つことで、設定できる
+```
+sudo spctl --master-disable
+```
+このコマンドを打つことで、オプションの選択肢が追加される
+
 ## ■その他
 * nortonのアップデートとかを実行すると、ネットワークが何故か不安定になる。再起動しないと解消されない<br>
 * 他にも、特にnortonのアップデートが実施されたあとでvpnのプロセスがやたらCPUを食った状態になってファンが強烈に回ったりする。<br>
