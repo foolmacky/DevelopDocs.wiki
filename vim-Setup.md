@@ -80,12 +80,14 @@ https://github.com/golang/tools/blob/master/gopls/README.md<br>
 ### govim(not vim-go)
 vimのlanguage server clientを使ってgolangをハンドリングするplugin<br>
 https://github.com/govim/govim<br>
-:cw でエラー内容などがcondole windowに表示される。エラーが解消すると、メッセージは消える。<br>
+:cw でエラー内容などがconsole windowに表示される。エラーが解消すると、メッセージは消える。<br>
 オムニ補完を起動するにはc-x,c-oを打鍵する必要がある。<br>
 オムニ補完モードに入ると、自動的にトップにウインドウが開くが、これをしない方法はないのか？<br>
 <br>
 言語ごとに、その言語をハンドリングするpluginと、言語ごとのlanguage serverが必要になる<br>
-プログラムソースを編集開始する前には、今回のソースのlanguage serverに着替えてから編集を開始する（当然か？）
+プログラムソースを編集開始する前には、今回のソースのlanguage serverに着替えてから編集を開始する（当然か？）<br>
+なぜかgovimを設定すると、vimの起動時の動作が非常に遅くなる現象が発生した。雰囲気的にはライブラリが読み込まれるのを待っている印象<br>
+しばらくそのままの状態で放置していたら、何故か改善された。何かローカルでコンパイルしていたのか？
 ## ■Go Debugg suppoort
 ### delve
 https://github.com/derekparker/delve<br>
