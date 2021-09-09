@@ -71,6 +71,7 @@ https://www.vim.org/scripts/script.php?script_id=2555
 vimのlangage server client<br>
 https://github.com/prabirshrestha/vim-lsp
 
+## ■ golang系
 ### go-pls
 vimのgolang langage server<br>
 GO111MODULE=on go get golang.org/x/tools/gopls@latest<br>
