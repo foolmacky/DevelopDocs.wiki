@@ -71,6 +71,11 @@ https://www.vim.org/scripts/script.php?script_id=2555
 vimのlangage server client<br>
 https://github.com/prabirshrestha/vim-lsp
 
+## ■ 参考になるページ
+* https://budougumi0617.github.io/2020/07/24/make_vimrc_with_lsp/
+* https://qiita.com/kitagry/items/216c2cf0066ff046d200
+* https://kitagry.github.io/blog/programmings/2020/10/vim-golang-dev/
+* https://mattn.kaoriya.net/software/vim/20200106103137.htm
 ## ■ golang系
 ### go-pls
 vimのgolang langage server<br>
@@ -78,7 +83,7 @@ GO111MODULE=on go get golang.org/x/tools/gopls@latest<br>
 https://github.com/golang/tools/blob/master/gopls/README.md<br>
 * goplsにはPATHを通していないと起動できないので、shellの設定に入れる
 
-### govim(not vim-go)
+### govim(not vim-go) 設定からはずした
 vimのlanguage server clientを使ってgolangをハンドリングするplugin<br>
 https://github.com/govim/govim<br>
 :cw でエラー内容などがconsole windowに表示される。エラーが解消すると、メッセージは消える。<br>
@@ -89,6 +94,8 @@ https://github.com/govim/govim<br>
 プログラムソースを編集開始する前には、今回のソースのlanguage serverに着替えてから編集を開始する（当然か？）<br>
 なぜかgovimを設定すると、vimの起動時の動作が非常に遅くなる現象が発生した。雰囲気的にはライブラリが読み込まれるのを待っている印象<br>
 しばらくそのままの状態で放置していたら、何故か改善された。何かローカルでコンパイルしていたのか？
+## ■Go Imports
+fmt, importsの自動設定などのために入れる
 ## ■Go Debugg suppoort
 ### delve
 https://github.com/derekparker/delve<br>
