@@ -1,4 +1,5 @@
 ## ■ライブラリのサンプルが美しい。
+* https://github.com/gorilla/websocket/blob/master/examples/echo/client.go
 * SIGNALのハンドリングもされていて、スタートのパターンとして最適だ
 ```
 import (
