@@ -81,4 +81,5 @@ func main() {
         }
     }
 }
+```
 * goroutineはchannelをclosureの仕組みで参照している。あんまり意識していないけど、とても大切
