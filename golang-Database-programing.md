@@ -21,6 +21,7 @@
 * golang tutorial https://golang.shop/ http://go-database-sql.org
 * database/sql interface https://astaxie.gitbooks.io/build-web-application-with-golang/content/ja/05.1.html
 ## ■Goのドライバ
+* ドライバ一覧 https://github.com/golang/go/wiki/SQLDrivers
 * Goのドライバは、単一のクエリによる複数の結果セットをサポートしていないので、複数の結果セットを返却するようなストアドプロシージャはうまく動作しない。
 * 明示的には複数ステートメントサポートをしていない。
 ```
