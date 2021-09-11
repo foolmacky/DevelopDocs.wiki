@@ -3,7 +3,84 @@
 * 値が入るのか、ポインタが入るのかは、実体データの型によって異なる<br>
 intならデータが入る。structは実体へのポインタが格納される<br>
 なので、deep copyしてもあまり気にしなくても大丈夫<br>
-* 値を更新したときにどうなるのかは、
+* interface{}のポインタにはinterface{}としての機能が「無い」ため、デリファレンスする必要がある
+```
+package main
+import log
+type Person struct {
+    Name string
+}
+
+func main() {
+    p := Person{Name: "hoge"}
+
+    iftest(p)
+    iftestNull(nil)
+    iftestNull()
+}
+
+//interface{}のタイプassertionはstructに関しても有効
+func iftest(param interface{} {
+    log.Println(param.(Person).Name)
+}
+
+func iftestNull(param interface{}) {
+    if param == nil {
+        log.Println("This is NULL")
+    }
+}
+```
+## ■type Interface
+* 異なるパッケージのinterfaceも満たすことができる
+* Interfaceを満たしている関数のリスナーをポインタ型にすると、そのStructのポインター変数しかインターフェースを満たさない。実体の変数はInterfaceを満たさない。
+* リスナーを実体にしていれば、両方満たす。
+```
+package main
+import log
+
+type PSample struct {
+    name string
+}
+
+type Sample struct {
+    name string
+}
+
+type AllStruct interface {
+    Exec()
+}
+
+func (psample *PSample) Exec() {
+    log.Println(psample.name)
+}
+//func (psample PSample) Exec() {
+    //log.Println(psample.name)
+//}
+//同じ関数定義を、ポインターと実体の両方で定義することはできない
+
+func main() {
+    psample := &Psample{name: "psample"}
+    sample := Sample{name: "sample"}
+    var allstructs = []AllStruct{psample, sample}
+
+    for _, sam := range allstructs {
+        sam.Exec()
+    }
+
+    psample2 := Psample{name: "psample2"}
+//実体を一度ポインタ変数に代入すれば、インターフェースを満たすことができる
+    var ppsample2 = &psample2
+    sample3 := &Sample{name: "psample3"}
+//実体の場合はポインタ変数にしても「当然」インターフェースを満たすことができる
+    var allstrct2 = []AllStruct{psample, sample, ppsample2, sample3}
+    for _, sam2 := range allstruct2 {
+        sam2.Exec()
+    }
+}
+```
+
+## ■pointer関連
+* Goでstruct以外の型のポインターを取得するプログラムは、だいたい全部間違っている　https://qiita.com/ruiu/items/e60aa707e16f8f6dccd8
 
 ## ■expert GO
 https://www.slideshare.net/takuyaueda967/go-77689475
