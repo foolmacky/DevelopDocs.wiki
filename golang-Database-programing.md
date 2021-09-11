@@ -46,4 +46,36 @@ DELETE FROM tbl1; DELETE FROM tbl2
 * prepared statementでのプレースホルダーパラメータの構文は、データベースにより異なる。
 ## ■更新系とトランザクションについて
 * Goでは基本的にトランザクションはデータストアへのコネクションを予約するオブジェクト
-* Begin()やCommit()等のトランザクション関連の関数を使い、begin, commitのようなSQL文を組み合わせて使わない。実際に使うと予期しない結果が起こる。
+* Begin()やCommit()等のトランザクション関連の関数を使い、begin, commitのようなSQL文を組み合わせて使わない。
+* 下手に使うとコネクションが開放されなくなったり、更新の一部が勝手に確定されたりする。
+* トランザクション中で、ステートメントをバッチ実行する方法はない。
+* トランザクション内で処理をしている間は、DB変数を呼び出してはいけない。それを呼び出すと、他のコネクションで処理される。
+* insert文、update文、delete文、そして行を返却しないSQLステートメントではExec()を使う。
+```
+err := db.Query("DELETE FROM users")
+```
+などとしてしまうと、sql.Rowsがクローズされるまでコネクションを閉じないため、リソース枯渇につながる。
+## ■結果セットの取得について
+* Goで結果セットを取得するには、唯一以下の手順しかない。正しい型の変数を作成しそのポインタを渡す必要がある。
+```
+var {
+    id int
+    name string
+)
+rows, err := db.Query("SELECT id, name FROM users WHERE id = ?", 1)
+if err != nil {
+    log.Fatal(err)
+}
+defer rows.Close()
+for rows.Next() {
+    err := rows.Scan(&id, &name)
+    if err != nil {
+        log.Ftal(err)
+    }
+    log.Println(id, name)
+}
+err = rows.Err()
+if err != nil {
+        log.Fatal(err)
+}
+```
