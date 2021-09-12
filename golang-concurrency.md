@@ -1,6 +1,7 @@
 ## やや古いが自分が美しいと思うパターン
 * https://jxck.hatenablog.com/entry/20130414/1365960707
 * シンプルで無駄のないコードは常にすべてのスタートになると思う
+* channelをクロージャーで参照している
 * タイムアウトを実現するサンプル
 ```
 func randomTime() time.Duration {
