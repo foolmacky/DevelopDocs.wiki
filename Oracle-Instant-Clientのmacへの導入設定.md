@@ -20,3 +20,12 @@ column define_servername new_value _SERVER_HOST noprint
 SELECT SYS_CONTEXT('USERENV','SERVER_HOST') define_servername from dual;
 set sqlprompt "_SERVER_HOST > "
 ```
+## ■goのtestなどでlibraryがロードできないエラーが出る
+```
+dyld: Library not loaded: @rpath/libclntsh.dylib.1.19.1
+```
+* これらのファイルはInstant clientのディレクトリに存在する
+* macの場合はDYLD_LIBRARY_PATH環境変数は無視されるようなので、oracleのmanualにしたがって/usr/local/libにシンボリックリンクを作成する
+```
+ln -s /Library/Oracle/instantclient_19_8/libclntsh.dylib.1.19.1 libclntsh.dylib.1.19.1
+```
