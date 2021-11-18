@@ -94,14 +94,15 @@ https://github.com/govim/govim<br>
 プログラムソースを編集開始する前には、今回のソースのlanguage serverに着替えてから編集を開始する（当然か？）<br>
 なぜかgovimを設定すると、vimの起動時の動作が非常に遅くなる現象が発生した。雰囲気的にはライブラリが読み込まれるのを待っている印象<br>
 しばらくそのままの状態で放置していたら、何故か改善された。何かローカルでコンパイルしていたのか？
-## language serverはGoのソースの定義元にジャンプしたりするときにGoのソースをリポジトリツリーに従ってサーチする。なので、mac上のソースの場所が実際のリポジトリに準拠していないと定義を探すことができず、ジャンプできない。<br>
+## Goのソースのpathについて
+ language serverはGoのソースの定義元にジャンプしたりするときにGoのソースをリポジトリツリーに従ってサーチする。なので、mac上のソースの場所が実際のリポジトリに準拠していないと定義を探すことができず、ジャンプできない。<br>
 ~/go/src/github.com/hogehoge/などにcloneすること
 ## ■Go Imports
 fmt, importsの自動設定などのために入れる
 ## ■Go Debugg suppoort
 ### delve
 https://github.com/derekparker/delve<br>
-go getでintallbr>
+go getでintall<br>
 xcodeのコマンドラインは、すでにx-codeをインストール済みのため、すでにインストールされているとエラーになる
 ### vim-delve
 https://github.com/sebdah/vim-delve<br>
