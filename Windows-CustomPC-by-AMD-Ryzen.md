@@ -67,3 +67,5 @@ regeditを開いて、HKEY_LOCAL_MACHINE > SYSTEM > CurrentControlSet > Enum > H
 * 2021.11.20にWindowsUpdateメニューからUpdateを実施。
 * 特に問題が発生する様子もなく、更新は20分ほどで完了した。
 * Update後にマウスのスクロールの向きが戻ったので、regeditで変更を実施した。
+* macと併用している自分にとっては、スタートボタンが中央にある方が使いやすい。ディスプレイが32インチででかいということもあるし。<br>
+心配していたGoogle日本語変換の問題もいまのところはない。
