@@ -59,3 +59,10 @@ func main() {
 	}
 }
 ```
+##いつも混乱する点を少し
+* contextでtimeoutしたり、キャンセルしたりするときは親routineでcontextを作成して、子routineに与えることで、子routineを制御する。作成した親自身を制御するのではない。<br>
+そして、制御した結果は親routineに返ってくる
+* closureで記載した場合は、子routineに親routineの変数が見えるが、子routineがキャンセルされたことが通知されても、その瞬間は子routineは生きているかもしれないので、両者で共有している変数に書き込んだりすると RACEエラーが発生する可能性がある
+* goroutine間のデータのやり取りは基本的にchannelを通じて行うべきだと思う。
+```
+```
