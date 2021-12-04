@@ -159,6 +159,9 @@ sudo spctl --master-disable
 ## ■Xcode Developer Tool
 * インストールにやたら時間がかかることがある。気長に放置すれば導入される。
 
+## macOS Monterey UPDATE
+* 2021.12.5 updated.
+
 ## ■その他
 * nortonのアップデートとかを実行すると、ネットワークが何故か不安定になる。再起動しないと解消されない<br>
 * 他にも、特にnortonのアップデートが実施されたあとでvpnのプロセスがやたらCPUを食った状態になってファンが強烈に回ったりする。<br>
