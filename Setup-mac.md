@@ -92,6 +92,15 @@ print(sys.path)
 #ranger本体の場所
 /usr/local/lib/python3.8/site-packages/ranger
 ```
+* または別の対応法として、環境変数PYTHONPATHにrangerがインストールされているPATHを追加する
+```
+#macOSに導入されているpytho3を判定して、通常はこのディレクトリにインストールされる
+/usr/local/lib/python3.8/site-packages/ranger
+
+#.zshrcにエントリを追加
+export PYTHONPATH=/usr/local/lib/python3.8/site-packages:$PYTHONPATH
+
+```
 ## ■shiftIt
 インストール、keyバインディング設定<br>
 * cmd+1 - 4, 0(center), l(fullscreen)
