@@ -49,7 +49,7 @@ firefoxが好きだったのだが、BigSurにアップしてからブラウザ�
 ## ■ranger
 sourceからinstall<br>
 ```
-git clone https:github.com/ranger/ranger.git
+git clone https://github.com/ranger/ranger.git
 ```
 .zshrcに設定を入れる
 ```
