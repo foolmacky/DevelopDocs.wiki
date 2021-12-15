@@ -4,7 +4,8 @@ macにOSSをインストールする場合、gitから取得してmakeする場�
 
 ## ■iTerm2を入れる
 普通にダウンロードして、導入。<br>
-color設定、右クリックにpaste設定
+color設定、右クリックにpaste設定<br>
+macOSをアップデートしたときなど、iTerm2のドックアイコンを右クリックして、windowのprofile作成メニューが出ないことがあるが、明示的に再度再起動すると出るようになる
 ## 現在の.zshrc
 ```
 export PATH=$HOME/.nodebrew/current/bin:$HOME/.cargo/bin:$HOME/go/bin:$PATH
