@@ -173,6 +173,16 @@ sudo spctl --master-disable
 * 2021.12.5 updated.当初は最悪文鎮化する不具合があったようだが、apple側で対処が完了したので、導入した。時間的には30min程度
 * アップデート後、Google日本語入力が正常に起動せず、再度インストールする必要があった。nortonを含めて、それ以外のプログラムはまだ異常は遭遇していない。
 * すでにHigh Sierraのときから、rangerが正しく起動できな状態になっていたが、python3がそもそも導入パスが変わったのか起動できなくなった
+* Montereyからネットワークの応答性をチェックするコマンドが標準でインストールされる<br>
+```
+> networkQuality
+==== SUMMARY ====
+Upload capacity: 76.907 Mbps
+Download capacity: 78.544 Mbps
+Upload flows: 16
+Download flows: 12
+Responsiveness: High (1616 RPM)
+```
 
 ## ■その他
 * nortonのアップデートとかを実行すると、ネットワークが何故か不安定になる。再起動しないと解消されない<br>
