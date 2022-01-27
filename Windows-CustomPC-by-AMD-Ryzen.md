@@ -69,3 +69,6 @@ regeditを開いて、HKEY_LOCAL_MACHINE > SYSTEM > CurrentControlSet > Enum > H
 * Update後にマウスのスクロールの向きが戻ったので、regeditで変更を実施した。
 * macと併用している自分にとっては、スタートボタンが中央にある方が使いやすい。ディスプレイが32インチででかいということもあるし。<br>
 心配していたGoogle日本語変換の問題もいまのところはない。
+## ■その後Windows11とRyzenのfTPMの組み合わせでの問題が指摘された
+* https://gigazine.net/news/20220127-amd-ftpm-windows-performance-down/
+* 現時点では解決策については公開されていない
