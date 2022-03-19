@@ -102,6 +102,7 @@ print(sys.path)
 export PYTHONPATH=/usr/local/lib/python3.8/site-packages:$PYTHONPATH
 
 ```
+* macOS montereyからrangerを最初に起動する際にxcodeによるbuildが行われ、数十秒待たされるようになった。そのあたりの仕組の変化はよくわかっていない。
 ## ■shiftIt
 インストール、keyバインディング設定<br>
 * cmd+1 - 4, 0(center), l(fullscreen)
