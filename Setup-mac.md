@@ -169,8 +169,11 @@ sudo spctl --master-disable
 
 ## ■Xcode Developer Tool
 * インストールにやたら時間がかかることがある。気長に放置すれば導入される。
+* Xcodeはinstallしたときのapple IDと紐付いてしまうため、導入後にmacのappleIDを変更すると、XCodeだけ以前のAppleIDにログインしないとUpdateできなくなったりする<br>
+その際、画面上は「iTune Storeにログインしろ」というポップアップが出て、いくら現在の正しいAppleIDとパスワードを入力してログインしても、ポップアップは消えない。
+* そうなってしまったら、一旦XCodeは完全に削除して、インストールし直したほうが良い。そのためには以下のコマンドでディレクトリ・ファイルを削除する
 
-## macOS Monterey UPDATE
+## ■macOS Monterey UPDATE
 * 2021.12.5 updated.当初は最悪文鎮化する不具合があったようだが、apple側で対処が完了したので、導入した。時間的には30min程度
 * アップデート後、Google日本語入力が正常に起動せず、再度インストールする必要があった。nortonを含めて、それ以外のプログラムはまだ異常は遭遇していない。
 * すでにHigh Sierraのときから、rangerが正しく起動できな状態になっていたが、python3がそもそも導入パスが変わったのか起動できなくなった
