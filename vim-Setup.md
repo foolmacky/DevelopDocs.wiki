@@ -69,7 +69,8 @@ https://www.vim.org/scripts/script.php?script_id=2555
 
 ### vim-lsp
 vimのlangage server client<br>
-https://github.com/prabirshrestha/vim-lsp
+https://github.com/prabirshrestha/vim-lsp<br>
+多分lspはlanguage server protocolの略で、golangのlanguage serverの名前がgo-plsだったり、pとlとsがやたら出るので混乱してしまう
 
 ## ■ 参考になるページ
 * https://budougumi0617.github.io/2020/07/24/make_vimrc_with_lsp/
