@@ -122,10 +122,19 @@ mac上では下に書いたclipboard設定をすることで、yancからc+vで�
 この設定をすると、タスクバーの表示が日本語のまま、入力は英数になったりする。表示の制御がちゃんとできていない
 * 日本語をONにしたらinsert modeにする: これはまだ手段が見つかっていない
 * https://www.soum.co.jp/misc/vim-no-susume/12/
+
 ## ■vim & clipboard
 :set clipboard=unnamed<br>
 で、pがシステムのクリップボードから貼り付ける形に設定変更した<br>
 yはシステムのクリップボードにyancするようになる
+
+## ■register 0 paste
+pで上書き貼り付けを行うと、元の文字列がregister 0に入ってしまうので、次にうっかりpで貼り付けてしまう。
+面倒くさいので、ちょっとダサいがCtrl+pで常にregister 0を貼り付けるようにマップした
+```
+inoremap <C-p> <C-r>0
+noremap <C-p> "0p
+```
 
 ## ■Multi画面の操作コマンド
 * cursorの画面移動 左画面へ:\<C-w\>h 同様に j, k, l
