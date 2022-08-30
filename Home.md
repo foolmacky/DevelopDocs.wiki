@@ -5,3 +5,4 @@ My documents for development.
 https://api.github.com/repos/foolmacky/DevelopDocs
 ```
 * size:の項目がそれに当たる。
+* 現時点では0になっているが。。。うーん
