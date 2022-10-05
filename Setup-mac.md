@@ -120,9 +120,10 @@ export PYTHONPATH=/usr/local/lib/python3.8/site-packages:$PYTHONPATH
 karabinar-element ver13で対応済み<br>
 shiftitは現行バージョンで動作するようだ
 ## ■golang
-brewで最新版がinstallできる。<br>
-updateする場合はbrew upgrade go
-* goのサイトにはmac用pkgも用意されているが、導入される場所がbrew版と異なる
+* brewでもインストールできるが、公式のpkgでインストールした。
+* 導入される場所がbrew版と異なる
+* uninstallするには  /usr/local/go ディレクトリと、/etc/paths.d/go ファイルを削除する
+  * https://go.dev/doc/manage-install
 ## ■LibreOffice for mac install
 ## ■node.js install
 macの場合複数のnode.jsをnodebrewを使って管理することができます。
