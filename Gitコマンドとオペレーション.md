@@ -15,6 +15,7 @@ git checkout master && git fetch upstream && git reset --hard upstream/master &&
 
 git checkout -b [branch name]
 
+git status
 git add -u
 git push origin hoge
 //remote共通リポジトリでPull Requestを作成
@@ -24,6 +25,12 @@ git config --list
 
 //remote設定の確認
 git remote -v
+
+//remote設定の変更。git remote -vの値を見ながら行う
+git remote set-url origin [new URL]
+
+//更新履歴
+git log --graph
 
 //remoteの他人のブランチを指定してローカルに取得する場合
 git clone -b [branch name] git@github.com:[他の誰か]/hoge.git -b [branch name]
@@ -42,10 +49,69 @@ git pull upstream hoge
 git push origin :tmp
 //または--delete optionをつける
 git push --delete origin hoge
-
 ```
 - 基本的にgitコマンドはローカル側は現在のカレントが自動的に選択されるので、指定するのはあくまでリモート側
 - 特定のブランチでソースを更新すると、コミットするまではそのファイルはlocalのすべてのブランチで更新後の内容で見える。コミットすると初めてそのブランチのファイルとしてfixされ、他のブランチでは更新前のファイルが見えるようになる
 - ファイルの削除も同様で、削除をコミットするまではどのブランチでも削除されているように見え、コミットすると他のブランチでは存在していることになる
 - branchから更にbranchを生成することも可能。git branchする際のカレントが、元ブランチになる
 - originに、pushする際は、基本的にローカルのブランチ名と、リモートのブランチ名は合致させる。ローカルのカレントを別のブランチとしてpushする事はできない。
+## ■ 日常のオペレーションあるある
+- branchを移動しようとしたときに、コミット前の更新ファイルが有ると移動できない。その場合、一旦その更新を棚上げする stash
+- stashは複数回可能で、指定して反映を戻すことができる
+```
+git stash
+
+//棚上げの参照。p optionで差分を表示できる
+git stash list -p
+
+//棚上げを再度適用
+git stash apply stash@{0}
+
+//棚上げが要らなくなったら、削除
+git stash drop stash@{0}
+```
+- 一度addしてしまったファイルを戻す。すべて戻すならファイル名を指定しない
+```
+git reset HEAD [ファイル名]
+//または
+git rm --cached -r [ファイル名]
+```
+- 直前のコミットを取り消す
+```
+git reset --hard HEAD^
+//hardは更新自体をなかったコトにする
+//softはcommitを戻して、更新自体は残す
+```
+- tagのみをremoteに付ける場合、originに対してのみ行う。ローカルに設定したものをremoteにpushする
+```
+//localにあるtagの参照
+git tag
+
+//localにつけて、push
+git tag -a v1.0.1 -m "message."
+git show v1.0.1
+git push origin v1.0.1
+```
+## ■ rebaseについて
+- localのブランチの派生元をmasterの別のコミットに変更する機能。普通はPRの確認中にmasterが更新されて、コンフリクトが発生したときや、master側の更新を取り込みたい場合に使う
+- localに取り込んだ最新版のmasterを使ってファイル比較、更新をするので、まず取り込みたい更新をlocalに持ってくる必要がある
+- もとのブランチ上にあったコミットは一度破棄され、新たに再作成される
+- 再作成の過程で、コミットごとにコンフリクトが発生したファイルについては再度修正を強要される。
+```
+//localのmasterを最新化する
+git checkout master && git fetch upstream && git reset --hard upstream/master && git push origin master
+
+//対象ブランチに移動して、rebase開始
+git checkout hoge
+git rebase master
+
+//コミットごとにコンフリクト情報が表示され、再編集を強制される。コンフリクトがない場合、そのままrebaseは完了する
+//修正が完了したら、add、確認、rebase継続
+git add -u
+git status
+git rebase --continue
+
+//必要回数繰り返す。不要な更新はskipすることもできる
+//successが表示されたら、originにpushする。すでにPRを上げている場合は、-forceオプションを付けないと、pushできない
+git push -f origin hoge
+```
