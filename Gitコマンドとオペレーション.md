@@ -4,7 +4,7 @@
 - git cloneした時点で、自動的にorigin設定される
 - remote共通リポジトリは upsteamとしてnetwork設定する。直接更新しないので、httpsでのURLで。
 - originに対してlocalのブランチをpush
-- upstreamに対してoriginのブランチからPull Requestを作成
+- upstreamに対してoriginのブランチからPull Requestを作成（GitHub UI上で）
 ```
 git clone git@github.com/hoge/hoge.git
 cd hoge
@@ -32,6 +32,17 @@ git clone -b [branch name] git@github.com:[他の誰か]/hoge.git -b [branch nam
 git clone https://github.com/hoge/hoge.git
 cd hoge
 git checkout [commit ID]
+//すでにclone済みだったら、git pullで取得する。localのブランチは存在していなくてOK
+git pull upstream [remote branch:local branch]
+
+//pullはfetchとmergeを同時に実行する。実行するとマージした内容が表示される
+git pull upstream hoge
+
+//remote branchを削除する。コロンの左辺は通常はローカルのブランチを指定するが、それをブランクにする
+git push origin :tmp
+//または--delete optionをつける
+git push --delete origin hoge
+
 ```
 - 基本的にgitコマンドはローカル側は現在のカレントが自動的に選択されるので、指定するのはあくまでリモート側
 - 特定のブランチでソースを更新すると、コミットするまではそのファイルはlocalのすべてのブランチで更新後の内容で見える。コミットすると初めてそのブランチのファイルとしてfixされ、他のブランチでは更新前のファイルが見えるようになる
