@@ -13,6 +13,7 @@ git remote add upsteam git://github.com/hoge/hoge.git
 //ごちゃごちゃしてわけわかになったら、再度矯正取得・更新
 git checkout master && git fetch upstream && git reset --hard upstream/master && git push origin master
 
+//カレントブランチ(master以外でもOK)からブランチを作成する
 git checkout -b [branch name]
 
 git status
