@@ -40,6 +40,10 @@ git clone -b [branch name] git@github.com:[他の誰か]/hoge.git -b [branch nam
 git clone https://github.com/hoge/hoge.git
 cd hoge
 git checkout [commit ID]
+//この場合ローカルのブランチ名が [Head detatched ad <commit id>]といった名前になる
+//git switchコマンドで変更できる
+git switch [new branch name]
+
 //すでにclone済みだったら、git pullで取得する。localのブランチは存在していなくてOK
 git pull upstream [remote branch:local branch]
 
