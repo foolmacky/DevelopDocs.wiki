@@ -56,3 +56,11 @@ col GRANTEE format a25
 col GRANTOR format a25
 col PRIVILEGE format a20
 ```
+## rlwrapでのwrap
+- 素のsqlplusコマンドはインラインでの編集などが非常にやりにくいため、通常はrlwrapでwrapする
+- sqlplusの設定ではpromptに色をつけられないので、rlwrapでoption設定するとつけることができる
+```
+//.zshrc
+alias sql='rlwrap sqlpus'
+alias sqlp='rlwrap -p"BLUE" sqlplus'
+```
