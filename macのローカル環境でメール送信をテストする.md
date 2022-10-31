@@ -8,7 +8,7 @@ postfix/postfix-script: starting the Postfix mail system
 
 ps auxww | grep postfix
 ```
-- sendmailコマンドでメールを送信、受信することができる
+- 動作確認としては、sendmailコマンドでメールを送信、受信することができる
 ```
 > echo This is test Mail. | sendmail HOGE@localhost
 
