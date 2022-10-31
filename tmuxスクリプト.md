@@ -105,6 +105,8 @@ tmux attach-session -t tmux-ssh
 use strict;
 use warnings;
 
+#use lib "/home/y/lib64/per15/site_per1/5.14";
+
 use File::Basename;
 use Getopt::Long 'GetOptions';
 use FileHandle;
