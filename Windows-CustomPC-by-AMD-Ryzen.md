@@ -72,3 +72,7 @@ regeditを開いて、HKEY_LOCAL_MACHINE > SYSTEM > CurrentControlSet > Enum > H
 ## ■その後Windows11とRyzenのfTPMの組み合わせでの問題が指摘された
 * https://gigazine.net/news/20220127-amd-ftpm-windows-performance-down/
 * 現時点では解決策については公開されていない
+## ■ Windows11 22H2 Update
+* アップデート自体は特に問題なく実施できた
+* マウスのスクロールを逆にしていたのが、デフォルト設定に戻ってしまった<br>
+HKEY_LOCAL_MACHINE > SYSTEM > CurrentControlSet > Enum > HID > VXXXXXXXXXX > Device Parameters > FlipFlopWheel の項目をすべて「1」に設定し、Windowsを再起動する
