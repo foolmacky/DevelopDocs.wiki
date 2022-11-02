@@ -78,3 +78,5 @@ regeditを開いて、HKEY_LOCAL_MACHINE > SYSTEM > CurrentControlSet > Enum > H
 HKEY_LOCAL_MACHINE > SYSTEM > CurrentControlSet > Enum > HID > VXXXXXXXXXX > Device Parameters > FlipFlopWheel の項目をすべて「1」に設定し、Windowsを再起動する
 * アップデート後に.NET Frameworkと累積更新プログラムを当てようとしたところ、PCが起動されない現象が発生した。<br>
 起動途中で電源が落ちてしまう。2回めくらいに正常に上がってくるけど、気になる
+* 頻繁に起動しない現象が発生するので、一旦ver.を21H2に戻した<br>
+戻すには「設定」「システム」「回復」の「戻す」ボタンを押して、あとは画面に従うだけ
