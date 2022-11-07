@@ -14,6 +14,8 @@ docker run -it -d --name centos7 centos:centos7
 //docker desktopのUIからでも起動できるが、portのbind, networkの設定などの細かい設定はコマンドでしかできない
 docker run -it -d --name centos7 -p 80:8080 -h foolmacky.centos7.com centos:centos7
 //ホスト側8080portとコンテナ80portが直結される
+//コンテナのhostnameを設定したので、ホストの/etc/hostsファイルに設定することができる
+0.0.0.0 foolmacky.centos7.com
 
 //containerにログイン
 docker exec -it centos7 /bin/sh
