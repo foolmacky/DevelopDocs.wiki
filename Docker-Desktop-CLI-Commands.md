@@ -12,7 +12,7 @@ docker images
 //imageの起動（コンテナ名付き)
 docker run -it -d --name centos7 centos:centos7
 //docker desktopのUIからでも起動できるが、portのbind, networkの設定などの細かい設定はコマンドでしかできない
-docker run -it -d --name centos7 -p IP:80:8080 centos:centos7
+docker run -it -d --name centos7 -p 80:8080 centos:centos7
 //ホスト側8080portとコンテナ80portが直結される
 
 //containerにログイン
