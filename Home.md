@@ -6,7 +6,7 @@ My documents for development.
 ## ■ Git
 - [Gitコマンドとオペレーション](https://github.com/foolmacky/DevelopDocs/wiki/Git%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%A8%E3%82%AA%E3%83%9A%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3)
 ## ■ golang
-- [golang closure](https://github.com/foolmacky/DevelopDocs/wiki/Git%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%A8%E3%82%AA%E3%83%9A%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3)
+- [golang closure](https://github.com/foolmacky/DevelopDocs/wiki/golang-closure)
 ## ■ shell
 - [shell and commands](https://github.com/foolmacky/DevelopDocs/wiki/shell-and-commands)
 ## ■ SSH
