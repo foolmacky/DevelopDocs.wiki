@@ -45,3 +45,4 @@ ps auxww | grep sshd
 //22portのbindを確認
 lsof -i
 ```
+- 同じnetworkの傘下に入っている他のcontainerとnameで通信が可能になる。
