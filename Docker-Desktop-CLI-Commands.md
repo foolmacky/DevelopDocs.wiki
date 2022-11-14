@@ -22,5 +22,26 @@ docker exec -it centos7 /bin/sh
 ```
 ## ■ container上でsystemctlを実行してdaemonを登録したい？
 - https://hub.docker.com/_/centos
-- コンテナを作成するときに予め設定するようだが、自分が試した感じでは実行できなかった。。。
+- containerを作成するときに予め設定するようだが、自分が試した感じでは実行できなかった。。。
 ## ■ container間で通信を行う
+- コンテナの起動時にnetwork設定を行うと、container名でアクセスできるようになる。これはCLIからのみ行うことができる
+```
+//networkの作成
+docker network create my-network
+
+//確認
+docker netowrk ls
+
+//containerを起動するときにオプションを付けて、networkに入れる
+docker run -it --name hogeserver --network my-network -v /Users/hoge:/home/hoge centos7/general
+
+//containerにはsshdがインストールされていないのでinstall
+yum install openssh-server lsof
+//秘密鍵を作成する必要がある
+/usr/sbin-sshd-keygen
+//sshdの起動。systemctlを使わなくても、バックグラウンドに行く
+/usr/sbin/sshd
+ps auxww | grep sshd
+//22portのbindを確認
+lsof -i
+```
