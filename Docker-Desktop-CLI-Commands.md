@@ -20,3 +20,7 @@ docker run -it -d --name centos7 -p 80:8080 -h foolmacky.centos7.com centos:cent
 //containerにログイン
 docker exec -it centos7 /bin/sh
 ```
+## ■ container上でsystemctlを実行してdaemonを登録したい？
+- https://hub.docker.com/_/centos
+- コンテナを作成するときに予め設定するようだが、自分が試した感じでは実行できなかった。。。
+## ■ container間で通信を行う
