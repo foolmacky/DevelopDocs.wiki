@@ -134,10 +134,15 @@ git push -f origin hoge
 - いきなりmasterブランチでやるのではなく、branchを切って実際に試してみる
 ```
 git filter-branch --tree-filter 'rm -f <削除するファイルの相対パス>' HEAD --all
+//または
+git filter-branch --tree-filter 'git rm -rf --cached --ignore-unmatch <削除するファイルの相対パス>' --prune-empty -- --all
 //ファイル指定は pkg/*.go などワイルドカード指定OK
+//git rmの場合は一旦ローカルのファイルは消されないので改めて削除する必要がある
+rm -rf <削除するファイルのパス>
 
 git reflog expire --expir=now --all
 
+//localに残っているオブジェクトを削除
 git gc --aggressive --prune=now
 
 //remoteにpushする
