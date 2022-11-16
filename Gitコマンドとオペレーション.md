@@ -128,3 +128,18 @@ git rebase --continue
 //successが表示されたら、originにpushする。すでにPRを上げている場合は、-forceオプションを付けないと、pushできない
 git push -f origin hoge
 ```
+## ■ リポジトリ上のファイルを完全に削除する
+- https://git-scm.com/docs/git-filter-branch
+- passwordファイルなどを誤ってコミットした場合、履歴も含めて削除する必要がある
+- いきなりmasterブランチでやるのではなく、branchを切って実際に試してみる
+```
+git filter-branch --tree-filter 'rm -f <削除するファイルの相対パス>' HEAD --all
+//ファイル指定は pkg/*.go などワイルドカード指定OK
+
+git reflog expire --expir=now --all
+
+git gc --aggressive --prune=now
+
+//remoteにpushする
+git push --force upstream master
+```
