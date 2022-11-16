@@ -132,6 +132,8 @@ git push -f origin hoge
 - https://git-scm.com/docs/git-filter-branch
 - passwordファイルなどを誤ってコミットした場合、履歴も含めて削除する必要がある
 - いきなりmasterブランチでやるのではなく、branchを切って実際に試してみる
+- コマンドはリポジトリのrootで打つ必要がある
+- 複数回実行した場合、前回のバックアップが残っているので --forceオプションを付けないとコマンドが実行できないかも
 ```
 git filter-branch --tree-filter 'rm -f <削除するファイルの相対パス>' HEAD --all
 //または
