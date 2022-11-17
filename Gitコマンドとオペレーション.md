@@ -150,6 +150,9 @@ git gc --aggressive --prune=now
 //対象のファイル履歴が残っているか？
 git log -- <削除したファイルのパス>
 
+//コミットの対象になっているファイルの一覧
+git show --pretty="" --name-only <commitID>
+
 //remoteにpushする
 git push --force upstream master
 ```
