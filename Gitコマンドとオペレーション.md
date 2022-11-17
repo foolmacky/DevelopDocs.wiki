@@ -131,7 +131,7 @@ git push -f origin hoge
 ## ■ リポジトリ上のファイルを完全に削除する
 - https://git-scm.com/docs/git-filter-branch
 - passwordファイルなどを誤ってコミットした場合、履歴も含めて削除する必要がある
-- いきなりmasterブランチでやるのではなく、branchを切って実際に試してみる
+- filter-branchコマンドはlocalのすべてのブランチを対象に処理するため、試すときは別途cloneして実行してみる
 - コマンドはリポジトリのrootで打つ必要がある
 - 複数回実行した場合、前回のバックアップが残っているので --forceオプションを付けないとコマンドが実行できないかも
 ```
@@ -146,6 +146,9 @@ git reflog expire --expir=now --all
 
 //localに残っているオブジェクトを削除
 git gc --aggressive --prune=now
+
+//対象のファイル履歴が残っているか？
+git log -- <削除したファイルのパス>
 
 //remoteにpushする
 git push --force upstream master
