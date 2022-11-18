@@ -1,4 +1,5 @@
-My documents for development.
+My documents for development.<br>
+自分のメモとして書いている。認識の間違いが含まれていると想定。
 ## ■ apple
 - [apple watch](https://github.com/foolmacky/DevelopDocs/wiki/Apple-Watch)
 - [mac Setup](https://github.com/foolmacky/DevelopDocs/wiki/mac-Setup)
