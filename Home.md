@@ -12,6 +12,7 @@ My documents for development.<br>
 - [golang SQL Database Programing](https://github.com/foolmacky/DevelopDocs/wiki/golang-Database-programing)
 - [golang panic recover](https://github.com/foolmacky/DevelopDocs/wiki/golang-panic-recover)
 - [golang sql mock extend](https://github.com/foolmacky/DevelopDocs/wiki/golang-sqlmock-extend)
+- [golang tips](https://github.com/foolmacky/DevelopDocs/wiki/golang-tips)
 ## ■ shell
 - [shell and commands](https://github.com/foolmacky/DevelopDocs/wiki/shell-and-commands)
 ## ■ SSH
