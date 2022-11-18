@@ -155,6 +155,8 @@ git show --pretty="" --name-only <commitID>
 
 //コミットに含まれるファイルの表示
 git show <commitID>:<ファイルのパス>
+//grep
+git grep <検索文字列>
 
 //remoteにpushする
 git push --force upstream master
