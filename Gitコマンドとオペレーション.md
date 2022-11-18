@@ -153,6 +153,10 @@ git log -- <削除したファイルのパス>
 //コミットの対象になっているファイルの一覧
 git show --pretty="" --name-only <commitID>
 
+//コミットに含まれるファイルの表示
+git show <commitID>:<ファイルのパス>
+
 //remoteにpushする
 git push --force upstream master
 ```
+- [（参考）Git - ブランチとは](https://git-scm.com/book/ja/v2/Git-%E3%81%AE%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E6%A9%9F%E8%83%BD-%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E3%81%A8%E3%81%AF)
