@@ -10,6 +10,9 @@ git clone git@github.com/hoge/hoge.git
 cd hoge
 git remote add upsteam git://github.com/hoge/hoge.git
 
+//cloneはhttpsでも
+git clone https://github.com/hoge/hoge
+
 //ごちゃごちゃしてわけわかになったら、再度矯正取得・更新
 git checkout master && git fetch upstream && git reset --hard upstream/master && git push origin master
 
