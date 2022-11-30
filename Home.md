@@ -18,6 +18,7 @@ My documents for development.<br>
 ## ■ SSH
 ## ■ Oracle
 - [Oracle SQLPlus設定](https://github.com/foolmacky/DevelopDocs/wiki/Oracle-SqlPlus-%E8%A8%AD%E5%AE%9A)
+- [Oracle TIPS](https://github.com/foolmacky/DevelopDocs/wiki/Oracle-Tips)
 ## ■ Docker
 - [Docker desktop CLI Commands](https://github.com/foolmacky/DevelopDocs/wiki/Docker-Desktop-CLI-Commands)
 ## ■ Others
