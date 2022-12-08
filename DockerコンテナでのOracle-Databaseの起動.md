@@ -26,7 +26,7 @@ Build completed in 375 seconds.
 mkdir oradata
 chmod 777 oradata
 ```
-- コンテナの割当portなどの細かい設定をしてコンテナを起動するので、DockerDesktoのUIではなく、コマンドでコンテナを起動する
+- コンテナの割当portなどの細かい設定をしてコンテナを起動するので、DockerDesktoのUIではなく、コマンドでコンテナを起動する（詳細のオプションはReadmeを見る）
 ```
 docker run --name oracle19 \
 -p 1521:1521 -p 5500:5500 -p 2484:2484 \
