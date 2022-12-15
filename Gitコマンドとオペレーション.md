@@ -47,8 +47,11 @@ git checkout [commit ID]
 //git switchコマンドで変更できる
 git switch [new branch name]
 
-//すでにclone済みだったら、git pullで取得する。localのブランチは存在していなくてOK
+//すでにclone済みだったら、特定のbranchは git pullで取得する。localのブランチは存在していなくてOK
 git pull upstream [remote branch:local branch]
+
+//checkoutでも取得できる
+git checkout -b [local_branch_name] origin/[remote branch name]
 
 //pullはfetchとmergeを同時に実行する。実行するとマージした内容が表示される
 git pull upstream hoge
@@ -111,7 +114,13 @@ git rm --cached -r [ファイル名]
 ```
 git reset --hard HEAD^
 //hardは更新自体をなかったコトにする
-//softはcommitを戻して、更新自体は残す
+//softはcommitを戻して、更新自体は残す＝commitを戻すcommitを追加する
+//すでにremoteにpushしている場合、戻してしまうとpushできなくなる
+```
+- コミットを戻す
+```
+git revert [コミットID]
+//コミットIDにrevert IDを指定することにより、「取り消しの取り消し」を行うこともできる
 ```
 - tagのみをremoteに付ける場合、originに対してのみ行う。ローカルに設定したものをremoteにpushする
 ```
