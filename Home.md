@@ -23,6 +23,10 @@ My documents for development.<br>
 - [DockerコンテナでのOracle Databaseの起動](https://github.com/foolmacky/DevelopDocs/wiki/Docker%E3%82%B3%E3%83%B3%E3%83%86%E3%83%8A%E3%81%A7%E3%81%AEOracle-Database%E3%81%AE%E8%B5%B7%E5%8B%95)
 ## ■ Docker
 - [Docker desktop CLI Commands](https://github.com/foolmacky/DevelopDocs/wiki/Docker-Desktop-CLI-Commands)
+## ■ vim
+- [vim cheat](https://github.com/foolmacky/DevelopDocs/wiki/vim-Cheats)
+- [vim Setup](https://github.com/foolmacky/DevelopDocs/wiki/vim-Setup)
+- [vimrc](https://github.com/foolmacky/DevelopDocs/wiki/vimrc-now)
 ## ■ Others
 - [SSL証明書の作成](https://github.com/foolmacky/DevelopDocs/wiki/ssl%E8%A8%BC%E6%98%8E%E6%9B%B8%E3%81%AE%E4%BD%9C%E6%88%90)
 
