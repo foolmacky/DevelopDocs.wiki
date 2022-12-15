@@ -17,7 +17,7 @@
 
 ## ■vimのterm機能
 * \:termでターミナルwindowが自動的に画面分割して開く。ranger配下からでも問題ない
-* terminal画面ではコマンドを打鍵した結果はスクロールバックできないが、\<C-w\>N で出力bufferをvimに取り込んで開くことができる
+* terminal画面ではコマンドを打鍵した結果はスクロールバックできないが、\<C-w\>N (ノーマルモード)で出力bufferをvimに取り込んで開くことができる
 * a or iを打つと、もとのterminal画面に戻る
 * bufferを取り込んだvimで \:q するとterminal画面自体が閉じるが、bufferを編集したりしているとterminal&bufferとして残り、vimを終了できない
 * 通常はterminal画面でexitするほうがいい。
