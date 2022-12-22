@@ -49,6 +49,27 @@ grant delete on SCHEMA.TABLE to [ROLE/USER];
 revoke select on SCHEMA.TABLE from [ROLE/USER];
 ```
 
+## ■ オブジェクトの確認
+```
+//簡易的
+select * from tab;
+
+//table
+select table_name from dba_tables where owner = 'OBJECT OWNER' order by table_name;
+//index
+select index_name from dba_indexes where owner = 'OBJECT OWNER' order by table_name,index_name;
+//partition table
+select table_name, partitioning_type, subpartitioning_type, partition_count from dba_part_tables where owner = 'OWNER' order by table_name;
+//sequence
+select sequence_name, last_number, max_value from dba_sequences where sequence_owner = 'OWNER' order by sequence_name;
+
+//other objects (function, procedure, package, type, synonym, etc)
+select object_type, object_name, status from dba_objects where owner = 'OWNER' and object_type = 'FUNCTION' order by object_type, object_name;
+
+//DDL
+select text from dba_source where owner = 'OWNER' and name = 'OBJECT名' order by line;
+```
+
 ## ■ OracleのStored Procedureに関連して
 OracleのProcに対して配列型のパラメータを予め定義して渡し、Procの中でLoop処理させてデータ処理することができる<br>
 ファイルから行を読み取って、その内容をTableに連続してインサートしたりするのに使える<br>
