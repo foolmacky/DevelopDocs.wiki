@@ -132,6 +132,27 @@ git tag -a v1.0.1 -m "message."
 git show v1.0.1
 git push origin v1.0.1
 ```
+## ■ PRのコンフリクトに対する対応
+- githubのUI上で行ってもいいのだが、localでconflict対応して、pushするほうがベターだと思う
+- masterブランチを最新にアップデートして、それを競合している作業ブランチにmergeする
+```
+//いつものやつ
+git checkout master && git fetch upstream && git reset --hard upstream/master && git push origin master
+
+//作業ブランチに移ってmerge
+git checkout <作業ブランチ>
+git merge master
+//mergeするとconflict内容が表示されるはず。fileのconflictを修正する
+
+//更新ファイルの確認
+git status
+git add <updated files> or git add -u
+
+//更新をコミット、リモートにpushする
+git commit
+git push origin <ブランチ名>
+//conflictは解消されるはず
+```
 ## ■ rebaseについて
 - localのブランチの派生元をmasterの別のコミットに変更する機能。普通はPRの確認中にmasterが更新されて、コンフリクトが発生したときや、master側の更新を取り込みたい場合に使う
 - localに取り込んだ最新版のmasterを使ってファイル比較、更新をするので、まず取り込みたい更新をlocalに持ってくる必要がある
