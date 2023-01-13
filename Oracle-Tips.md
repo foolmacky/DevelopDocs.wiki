@@ -68,6 +68,9 @@ select object_type, object_name, status from dba_objects where owner = 'OWNER' a
 
 //DDL
 select text from dba_source where owner = 'OWNER' and name = 'OBJECT名' order by line;
+
+//synonymのorigin
+select owner, synonym_name, table_owner, table_name from dba_synonyms where synonym_name = 'HOGE' and owner = 'OWNER';
 ```
 
 ## ■ OracleのStored Procedureに関連して
