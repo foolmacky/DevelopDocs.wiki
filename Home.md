@@ -27,6 +27,8 @@ My documents for development.<br>
 - [vim cheat](https://github.com/foolmacky/DevelopDocs/wiki/vim-Cheats)
 - [vim Setup](https://github.com/foolmacky/DevelopDocs/wiki/vim-Setup)
 - [vimrc](https://github.com/foolmacky/DevelopDocs/wiki/vimrc-now)
+## ■ Windows Custom PC by AMD Ryzen
+- [Windows CustomPC by AMD Ryzen](https://github.com/foolmacky/DevelopDocs/wiki/Windows-CustomPC-by-AMD-Ryzen)
 ## ■ Others
 - [SSL証明書の作成](https://github.com/foolmacky/DevelopDocs/wiki/ssl%E8%A8%BC%E6%98%8E%E6%9B%B8%E3%81%AE%E4%BD%9C%E6%88%90)
 
