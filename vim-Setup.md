@@ -36,7 +36,7 @@ end run
 ## ■vim setup
 https://www.vim.org/<br>
 sourceから最新版をmake , sudo make installで入れる<br>
-詳細はREADMEdoc/* src/INSTALL を参照のこと<br>
+詳細はREADMEdir/* src/INSTALL src/INSTALLmac.txt を参照のこと<br>
 cui版でありながら、普通にマウスも使える。gvimはいらないかもしれない。<br>
 macでcompileする際には make, make test, sudo make installで入れるが、make testでエラーが出るかもしれない
 ```
