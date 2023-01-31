@@ -13,6 +13,8 @@ My documents for development.<br>
 - [golang panic recover](https://github.com/foolmacky/DevelopDocs/wiki/golang-panic-recover)
 - [golang sql mock extend](https://github.com/foolmacky/DevelopDocs/wiki/golang-sqlmock-extend)
 - [golang tips](https://github.com/foolmacky/DevelopDocs/wiki/golang-tips)
+## ■ Rust
+
 ## ■ shell
 - [shell and commands](https://github.com/foolmacky/DevelopDocs/wiki/shell-and-commands)
 ## ■ SSH
