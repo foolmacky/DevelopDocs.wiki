@@ -14,7 +14,7 @@ My documents for development.<br>
 - [golang sql mock extend](https://github.com/foolmacky/DevelopDocs/wiki/golang-sqlmock-extend)
 - [golang tips](https://github.com/foolmacky/DevelopDocs/wiki/golang-tips)
 ## ■ Rust
-
+- [Rust Setup](https://github.com/foolmacky/DevelopDocs/wiki/Rust-setup)
 ## ■ shell
 - [shell and commands](https://github.com/foolmacky/DevelopDocs/wiki/shell-and-commands)
 ## ■ SSH
