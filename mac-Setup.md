@@ -89,8 +89,8 @@ ranger --copy-config=rifle
 ```
 ext mod = $EDITOR --"$@"
 ```
-rangerはpythonのプログラムだが、macOSのpythonは2.7, developer toolをインストールすることでv3.8が別ディレクトリに導入される<br>
-rangerの起動スクリプト(\/usr\/local\/bin\/ranger)は developer toolの3.8を直接冒頭で指定して実行する形になっているが、ranger本体のライブラリの場所はdevelopper toolとことなっているため、import rangerでエラーが発生する<br>
+rangerはpythonのプログラムだが、macOSのpythonは2.7, developer toolをインストールすることでv3.xが別ディレクトリに導入される<br>
+rangerの起動スクリプト(\/usr\/local\/bin\/ranger)は developer toolの3.xを直接冒頭で指定して実行する形になっているが、ranger本体のライブラリの場所はdevelopper toolとことなっているため、import rangerでエラーが発生する<br>
 python3.8がどこをライブラリのimportパスに指定しているか調べて、ranger本体のディレクトリのsimbolic linkをそこに作成する
 ```
 #!/Library/Developer/CommandLineTools/usr/bin/phthon3
@@ -101,6 +101,13 @@ print(sys.path)
 #このスクリプトで表示されるpathのsite-packagesディレクトリの下にlinkを作成
 #ranger本体の場所
 /usr/local/lib/python3.8/site-packages/ranger
+```
+* あるいはrangerの起動スクリプトが指定しているpython3のパスにlinkを作成する
+```
+//error message
+ranger:2: /usr/local/bin/ranger: bad interpreter: /Library/Developer/CommandLineTools/usr/bin/python3: no such file or directory
+
+sudo ln -s /Library/Frameworks/Python.framework/Version/3.9/bin/python3 /Library/Developer/CommandLineTools/usr/bin/python3
 ```
 * または別の対応法として、環境変数PYTHONPATHにrangerがインストールされているPATHを追加する
 ```
