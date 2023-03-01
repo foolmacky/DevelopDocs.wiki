@@ -176,6 +176,46 @@ git rebase --continue
 //successが表示されたら、originにpushする。すでにPRを上げている場合は、-forceオプションを付けないと、pushできない
 git push -f origin hoge
 ```
+## ■過去のコミットのコメントを修正する
+- 最新のコミットのコメントを修正するのは簡単
+```
+git commit --amend -m "正しいコミットコメント"
+```
+- 過去のコミットコメントを修正するのは、対象のコミットのコメントを修正して、それ以降のコミットをrebaseで適用することになるので、古いコミットの場合は大変なことになる
+```
+//まずは修正死体コメントを探す
+git log | grep hoge
+caf173eb hogehoge
+485fllws これはhogeです
+　：
+
+//対象のコミットを指定してrebase開始
+git rebase -i <commitid>
+pick caf173eb hogehoge
+pick jenv84mn 関係ないコミット
+pick 485fllws これはhogeです
+  ：
+//関係ないコミットを含めて、コミットのリストが提示されるので、修正したいコミットの冒頭の「pick」を「edit」に変更して保存する
+//edit以外について自動でrebaseする形で処理が開始される
+//edit指定したコミットに到達すると、処理が一時停止しするので、git commit --amend コマンドでコメントを修正
+//修正したら、git rebase --continueで処理を継続する。
+//git rebase --skipで処理をスキップすることもできる（結果がどうなるかはわからない）
+//途中コンフリクトなど、自動でrebaseできないコミットが発生すると、処理が停止する
+```
+- ただ単に更新を重ねているはずなのだが、かなりの確率でconflictが発生する
+- 場合にもよるが、通常のコンフリクトと同様に、ファイルを正しくしなくてはいけない
+```
+//特定のコミットのファイルで上書きする
+git show [HEAD|commit id]:<ファイル名> > <ファイル名>
+//更新したら、addする
+git add <ファイル名>
+git rebase --continue
+//メッセージを書くvimが開くので、特に追加記載がなければそのまま保存すると先に進む
+
+//fileのリネームなどで削除されているケースも有る
+git rm <ファイル名>
+//この場合は自動的にaddされるので、addはいらない
+```
 ## ■ リポジトリ上のファイルを完全に削除する
 - https://git-scm.com/docs/git-filter-branch
 - passwordファイルなどを誤ってコミットした場合、履歴も含めて削除する必要がある
@@ -208,43 +248,5 @@ git grep <検索文字列>
 
 //remoteにpushする
 git push --force upstream master
-```
-## ■過去のコミットのコメントを修正する
-- 最新のコミットのコメントを修正するのは簡単
-```
-git commit --amend -m "正しいコミットコメント"
-```
-- 過去のコミットコメントを修正するのは、対象のコミットのコメントを修正して、それ以降のコミットをrebaseで適用することになるので、古いコミットの場合は大変なことになる
-```
-//まずは修正死体コメントを探す
-git log | grep hoge
-caf173eb hogehoge
-485fllws これはhogeです
-　：
-
-//対象のコミットを指定してrebase開始
-git rebase -i <commitid>
-pick caf173eb hogehoge
-pick jenv84mn 関係ないコミット
-pick 485fllws これはhogeです
-  ：
-//関係ないコミットを含めて、コミットのリストが提示されるので、修正したいコミットの冒頭の「pick」を「edit」に変更して保存する
-//edit以外について自動でrebaseする形で処理が開始される
-//edit指定したコミットに到達すると、処理が一時停止しするので、git commit --amend コマンドでコメントを修正し、git rebase --continueで処理を継続する
-//途中コンフリクトなど、自動でrebaseできないコミットが発生すると、処理が停止する
-```
-- ただ単に更新を重ねているはずなのだが、かなりの確率でconflictが発生する
-- 場合にもよるが、通常のコンフリクトと同様に、ファイルを正しくしなくてはいけない
-```
-//特定のコミットのファイルで上書きする
-git show [HEAD|commit id]:<ファイル名> > <ファイル名>
-//更新したら、addする
-git add <ファイル名>
-git rebase --continue
-//メッセージを書くvimが開くので、特に追加記載がなければそのまま保存すると先に進む
-
-//fileのリネームなどで削除されているケースも有る
-git rm <ファイル名>
-//この場合は自動的にaddされるので、addはいらない
 ```
 - [（参考）Git - ブランチとは](https://git-scm.com/book/ja/v2/Git-%E3%81%AE%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E6%A9%9F%E8%83%BD-%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E3%81%A8%E3%81%AF)
