@@ -132,6 +132,10 @@ git tag -a v1.0.1 -m "message."
 git show v1.0.1
 git push origin v1.0.1
 ```
+- remote側のログを見る
+```
+git log --online upstream/master
+```
 ## ■ PRのコンフリクトに対する対応
 - githubのUI上で行ってもいいのだが、localでconflict対応して、pushするほうがベターだと思う
 - masterブランチを最新にアップデートして、それを競合している作業ブランチにmergeする
