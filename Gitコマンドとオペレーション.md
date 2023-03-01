@@ -209,6 +209,30 @@ git grep <検索文字列>
 //remoteにpushする
 git push --force upstream master
 ```
+## ■過去のコミットのコメントを修正する
+- 最新のコミットのコメントを修正するのは簡単
+```
+git commit --amend -m "正しいコミットコメント"
+```
+- 過去のコミットコメントを修正するのは、対象のコミットのコメントを修正して、それ以降のコミットをrebaseで適用することになるので、古いコミットの場合は大変なことになる
+```
+//まずは修正死体コメントを探す
+git log | grep hoge
+caf173eb hogehoge
+485fllws これはhogeです
+　：
+
+//対象のコミットを指定してrebase開始
+git rebase -i <commitid>
+pick caf173eb hogehoge
+pick jenv84mn 関係ないコミット
+pick 485fllws これはhogeです
+  ：
+//関係ないコミットを含めて、コミットのリストが提示されるので、修正したいコミットの冒頭の「pick」を「edit」に変更して保存する
+//edit以外について自動でrebaseする形で処理が開始される
+//edit指定したコミットに到達すると、処理が一時停止しするので、git commit --amend コマンドでコメントを修正し、git rebase --continueで処理を継続する
+//途中コンフリクトなど、自動でrebaseできないコミットが発生すると、処理が停止する
+```
 - ただ単に更新を重ねているはずなのだが、かなりの確率でconflictが発生する
 - 場合にもよるが、通常のコンフリクトと同様に、ファイルを正しくしなくてはいけない
 ```
