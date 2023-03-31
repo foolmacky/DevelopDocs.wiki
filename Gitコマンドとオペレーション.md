@@ -22,6 +22,7 @@ git checkout -b [branch name]
 git status
 git add -u
 git push origin hoge
+//pushで指定しているbranchはリモート側
 //remote共通リポジトリでPull Requestを作成
 
 //設定値の参照
