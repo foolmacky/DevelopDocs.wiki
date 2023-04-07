@@ -136,6 +136,13 @@ inoremap <C-p> <C-r>0
 noremap <C-p> "0p
 ```
 
+## ■ ChatGPTをvimから使う
+- ChatGPTのAPIを使うために、アカウント作成をして、API KEYを取得する
+  - loginした状態で、この画面を表示させると、Keyを作成するボタンが表示されるはず
+  - https://platform.openai.com/docs/quickstart/build-your-application
+- mattnさんのpluginをありがたく使わせてもらう
+  - [mattnさんの説明ページ](https://zenn.dev/vim_jp/articles/26eb77fea1e9a4)
+
 ## ■Multi画面の操作コマンド
 * cursorの画面移動 左画面へ:\<C-w\>h 同様に j, k, l
 * 画面自体を移動する 縦分割して左に:\<C-w\>H 同様に J, K, L
