@@ -4,6 +4,7 @@ ChatGPTでの開発の感覚を掴むため、サンプルコードを書いて�
 - loginしていれば、新たに追加Keyを生成できる。過去のKeyは発行時点でしか、見ることはできない。
 - 実際の利用の課金がどのレベルになっているかの照会 https://platform.openai.com/account/usage
 - 参考：https://www.youtube.com/watch?v=oOUBvdLKLK4&t=330s
+- browserはchromeを使用。saferiでも動作するようだが、未確認。FireFoxは動作しない
 ## ■ sample APPの実装
 - 処理の流れ
   - ブラウザ側で音声認識：テキスト化
@@ -139,3 +140,7 @@ async function createVoice(text) {
 - VICEVOXが音声を読み上げている最中は、マイクをOFFにしないと、ChatGPTからの返答を更に認識してしまう
 - あくまでサンプル実装として、localhostのVOICEVOXにリクエストする際は、Access-Control-Allow-Originを設定しないとCORSエラーが発生する。サービスで使うソースからは削除
 - ローカルのファイルを読み込んで実行する場合は、webkitSpeechRecognition.start()をすると、「マイクをブラウザから使うか否か」を確認するダイアログが毎回開くので、Docker上のwebサーバから取得する形にする。そうすると、最初の1回目のみアラートが出る
+- chromeの起動についてはCORSエラーを強制的にOFFにするため、以下のオプションをつける
+```
+open -n -a /Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome --args --user-data-dir=“/Users/foolmacky/tmp” --disable-web-security --use-fake-ui-for-media-stream
+```
