@@ -31,7 +31,7 @@ My documents for development.<br>
 - [vim Setup](https://github.com/foolmacky/DevelopDocs/wiki/vim-Setup)
 - [vimrc](https://github.com/foolmacky/DevelopDocs/wiki/vimrc-now)
 ## ■ChatGPT
-- 
+- [ChatGPT javascript application](https://github.com/foolmacky/DevelopDocs/wiki/ChatGPT-javascript-application)
 ## ■ Windows Custom PC by AMD Ryzen
 - [Windows CustomPC by AMD Ryzen](https://github.com/foolmacky/DevelopDocs/wiki/Windows-CustomPC-by-AMD-Ryzen)
 ## ■ Others
