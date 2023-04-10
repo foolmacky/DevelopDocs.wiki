@@ -133,3 +133,9 @@ async function createVoice(text) {
 
 </html>
 ```
+## ■ 独り言
+- webkitSpecRecognition.interimResultsはfalseにしないと、変換途中のテキストがリターンされて、onresultイベントが複数回発生してしまう
+- それでもまだ中身が「空」の状態でイベントが発生するので、中身が空の場合は処理が実行されないように制御
+- VICEVOXが音声を読み上げている最中は、マイクをOFFにしないと、ChatGPTからの返答を更に認識してしまう
+- あくまでサンプル実装として、localhostのVOICEVOXにリクエストする際は、Access-Control-Allow-Originを設定しないとCORSエラーが発生する。サービスで使うソースからは削除
+- ローカルのファイルを読み込んで実行する場合は、webkitSpeechRecognition.start()をすると、「マイクをブラウザから使うか否か」を確認するダイアログが毎回開くので、Docker上のwebサーバから取得する形にする。そうすると、最初の1回目のみアラートが出る
