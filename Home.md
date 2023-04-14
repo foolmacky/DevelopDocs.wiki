@@ -33,6 +33,7 @@ My documents for development.<br>
 - [vim cheat](https://github.com/foolmacky/DevelopDocs/wiki/vim-Cheats)
 - [vim Setup](https://github.com/foolmacky/DevelopDocs/wiki/vim-Setup)
 - [vimrc](https://github.com/foolmacky/DevelopDocs/wiki/vimrc-now)
+- [github copilot on vim](https://github.com/foolmacky/DevelopDocs/wiki/github-copilot-on-vim)
 ## ■ChatGPT
 - [ChatGPT javascript application](https://github.com/foolmacky/DevelopDocs/wiki/ChatGPT-javascript-application)
 ## ■ Windows Custom PC by AMD Ryzen
