@@ -15,6 +15,7 @@ My documents for development.<br>
 - [golang tips](https://github.com/foolmacky/DevelopDocs/wiki/golang-tips)
 ## ■ Rust
 - [Rust Setup](https://github.com/foolmacky/DevelopDocs/wiki/Rust-setup)
+- [Rust trait](https://github.com/foolmacky/DevelopDocs/wiki/Rust-trait)
 ## ■ shell
 - [shell and commands](https://github.com/foolmacky/DevelopDocs/wiki/shell-and-commands)
 ## ■ SSH
