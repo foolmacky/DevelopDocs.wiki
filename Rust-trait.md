@@ -67,7 +67,7 @@ where Number: TraitName {
 		//実装
 }
 ```
-	- traitの指定は複数でもOK
+- traitの指定は複数でもOK
 ```
 fn func_name<Number>(x: Number) -> Number
 where Number: TraitName1 + TraitName2 {
