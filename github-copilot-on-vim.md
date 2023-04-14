@@ -15,6 +15,6 @@ nodebrew install-binary v18.16.0
 nodebrew ls
 nodebrew use v18.16.0
 nodebrew ls
-//currentが指定ver.担っていることを確認
+//currentが指定ver.になっていることを確認
 node -v
 ```
