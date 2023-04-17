@@ -2,6 +2,7 @@
 - Rustにおいてポリモーフィズムを実現する機能
 - 型が持っている能力（何ができるか）を決めるのがtrait＝メソッドシグニチャの集合体
 - ある型が「traitを実装している」＝traitで指定されたメソッドをすべて実装されている
+- traitの実装上の制約は、Rustがコンパイル時に実際の型が確定してメモリをFixすることから来ている
 
 ## ■ traitの実装
 - impl文で型に対してtraitを実装する
@@ -54,6 +55,32 @@ fn main() {
 //Display traitを実装している型に対するToString traitの実装
 impl<T: Display> ToString for T {
     // --snip--
+}
+```
+- trait境界を活用することで、特定のtraitを実装する型に対するメソッド実装を条件分けできる
+```
+use std::fmt::Display;
+
+struct PairT> {
+    x: T,
+    y: T,
+}
+
+//常に実装
+impl<T> Pair<T> {
+    fn new(x: T, y: T) -> Self {
+        Self {
+            x,
+            y,
+        }
+    }
+}
+
+//内部の型TがDisplay traitとPartialOrd traitを実装しているときだけ実装
+impl<T: Display + PartialOrd> Pair<T> {
+    fn cmp_display(&self) {
+        : 
+    }
 }
 ```
 - traitはstaticメソッド,コンストラクタをサポートしている。
