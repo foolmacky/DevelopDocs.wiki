@@ -11,6 +11,7 @@ trait TraitName {
 }
 ```
 - traitでのSelfはその関数を呼び出した型と同じ型がリターンすることを示す
+	- Self型を使うtraitにはtraitオブジェクトは使えない
 - traitの実装では定義されている関数はtraitの定義と完全に一致している必要があり、多くてもいけない
 - traitは継承できる
 ```
@@ -76,6 +77,7 @@ where Number: TraitName1 + TraitName2 {
 }
 ```
 - 外部で実装された型にメソッドを追加
+	- 任意の型にtraitを実装することができるが、traitか型のどちらかがそのスコープで新たに導入された場合に限定される
 	- 標準の型に直接固有のメソッドを加えることは許可されていないが、traitを使ってメソッドを結びつけることができる
 ```
 trait HasLength {
@@ -199,7 +201,7 @@ fn parse_csv_document(src: impl std::io::BufRead) -> std::io::Result<Vec<Vec<Str
     :
 }
 ```
-- 返り値を指定。帰り値が一つのときのみ使える
+- 返り値を指定。返り値が一つのときのみ使える
 ```
 fn combine_vecs(
     v: Vec<i32>,
