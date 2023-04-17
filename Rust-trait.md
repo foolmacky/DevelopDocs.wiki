@@ -207,3 +207,9 @@ fn combine_vecs(
     v.into_iter().chain(u.into_iter()).cycle()
 }
 ```
+- trait型の変数を直接定義することはできないが、traitオブジェクトへの参照を変数定義できる。
+```
+use std::io::Write;
+
+let writer: &mut Write = &mut buf;
+```
