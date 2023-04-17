@@ -13,7 +13,7 @@ trait TraitName {
 - traitでのSelfはその関数を呼び出した型と同じ型がリターンすることを示す
 	- Self型を使うtraitにはtraitオブジェクトは使えない
 - traitの実装では定義されている関数はtraitの定義と完全に一致している必要があり、多くてもいけない
-- traitは継承できる
+- traitは継承できる。既存のtraitにメソッドを追加したい場合に使う
 ```
 trait TraitName1TraitName2: TraitNameName1 + TraitNameName2 {}
 ```
@@ -54,6 +54,19 @@ fn main() {
 //Display traitを実装している型に対するToString traitの実装
 impl<T: Display> ToString for T {
     // --snip--
+}
+```
+- traitはstaticメソッド,コンストラクタをサポートしている。
+	- staticメソッドがあるtraitでtraitオブジェクトを作成する場合は、traitの定義でstaticメソッドにSized設定を入れる
+```
+trait StringSet {
+//selfを引数に取らない。staticメソッド：コンストラクタ
+//traitオブジェクトはこれらのメソッドをサポートしないことを明示
+	fn new() -> Self
+		where Self: Sized;
+	fn from_slice(strings: &[&str]) -> Self
+		where Self: Sized;
+	fn contains(&self, string: &str) -> bool;
 }
 ```
 
