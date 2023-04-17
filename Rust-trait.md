@@ -17,7 +17,8 @@ trait TraitName {
 trait TraitName1TraitName2: TraitNameName1 + TraitNameName2 {}
 ```
 - trait内で宣言されたメソッドはお互いにcallできる
-- trait宣言内で実装されたデフォルトメソッドはオーバーライドできる
+- trait宣言内で実装されたデフォルトメソッドはそのまま使うことも、オーバーライドすることもできる
+- デフォルト実装があるときは、それ以外の関数を実装することでtraitとしてOKとなる
 - 複数のtraitで同じsyntaxの関数が実装されている場合は、traitを明示指定して呼び出す
 ```
 struct Form {
