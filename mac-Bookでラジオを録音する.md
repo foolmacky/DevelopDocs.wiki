@@ -14,3 +14,6 @@
 - 複合出力の登録
   - アプリケーション/Audio MIDI設定.appを起動して、複合出力装置を追加、macのスピーカーと、SoundFlower(2h)を設定する
 - 録音後は、サウンドの出力先をmacの内蔵スピーカーに戻す
+- 何度も聞いて、練習する
+  - Melissaプレイヤーが非常に優れている。特定部分をLoopしたり、再生速度を落としたりできる
+  - https://github.com/mosynthkey/Melissa
