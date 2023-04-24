@@ -1,5 +1,6 @@
 ## ■ ラジオ英会話
 - らじるらじるで聞ける https://www.nhk.or.jp/radio/hensei/
+  - 6:45, 0:25, 21:45 1週間分：日曜9:45〜
 - 内部のスピーカー音声を入力として得るデバイスをインストールする
   - Soundflowerをダウンロード https://github.com/mattingalls/Soundflower/releases
   - install時にデバイスに直結するので、「設定を許可しろ」と設定画面が出て、一旦インストールは失敗してしまう。
