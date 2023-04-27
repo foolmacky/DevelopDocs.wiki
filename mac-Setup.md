@@ -209,3 +209,5 @@ Responsiveness: High (1616 RPM)
 * nortonのアップデートとかを実行すると、ネットワークが何故か不安定になる。再起動しないと解消されない<br>
 * 他にも、特にnortonのアップデートが実施されたあとでvpnのプロセスがやたらCPUを食った状態になってファンが強烈に回ったりする。<br>
 * アクティビティモニタでprocessをkillするか、macを再起動すれば状況は解消される
+* 何故かnortonのプロセスがCPUを浪費する状況が改善されないので、こちらの手順から再インストールを実施
+  * https://support.norton.com/sp/ja/jp/home/current/solutions/v117027269
