@@ -55,6 +55,10 @@ u : 上に半ページスクロール
 G : 一番下にスクロール
 gg : 一番上にスクロール
 ```
+## ■ terminal fontの選択
+- コーディングやpassword、Keyを入力する際にどうしても「l」「I」「1」「0」「O」の区別がつきにくく、間違えてしまう。
+- 視認性を高める等長フォントを導入して使う。自分はCicaを選択している
+- https://github.com/miiton/Cica
 
 ## ■ranger
 sourceからinstall<br>
