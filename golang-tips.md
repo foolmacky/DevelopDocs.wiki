@@ -84,6 +84,8 @@ func main() {
 * 埋め込みによってインターフェース的には透過的に満たしていたとしても、それはそのオブジェクトを「使っている」側から見た話であって、埋め込まれた側のstructから、埋め込まれているstructの属性が見える、ということではない。
 
 ## ■pointer関連
+* [Allocation efficiency in high-performance Go services](https://segment.com/blog/allocation-efficiency-in-high-performance-go-services/)
+* [goで書いたコードがヒープ割当になるかを確認する方法](https://hnakamur.github.io/blog/2018/01/30/go-heap-allocations/) 上記記事の日本語考察
 * Goでstruct以外の型のポインターを取得するプログラムは、だいたい全部間違っている　https://qiita.com/ruiu/items/e60aa707e16f8f6dccd8
 
 ## ■expert GO
