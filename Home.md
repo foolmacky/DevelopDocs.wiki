@@ -11,6 +11,7 @@ My documents for development.<br>
 - [golang panic recover](https://github.com/foolmacky/DevelopDocs/wiki/golang-panic-recover)
 - [golang sql mock extend](https://github.com/foolmacky/DevelopDocs/wiki/golang-sqlmock-extend)
 - [golang tips](https://github.com/foolmacky/DevelopDocs/wiki/golang-tips)
+- [golang reflect](https://github.com/foolmacky/DevelopDocs/wiki/golang-reflect)
 ## ■ Rust
 - [Rust Setup](https://github.com/foolmacky/DevelopDocs/wiki/Rust-setup)
 - [Rust trait](https://github.com/foolmacky/DevelopDocs/wiki/Rust-trait)
