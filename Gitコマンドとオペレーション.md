@@ -5,6 +5,7 @@
 - remote共通リポジトリは upsteamとしてnetwork設定する。直接更新しないので、httpsでのURLで。
 - originに対してlocalのブランチをpush
 - upstreamに対してoriginのブランチからPull Requestを作成（GitHub UI上で）
+- 現在ではmasterブランチはmainに移行しつつある
 ```
 git clone git@github.com/hoge/hoge.git
 cd hoge
