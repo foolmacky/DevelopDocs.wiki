@@ -7,19 +7,20 @@
     - スクリプト https://www.nhk.or.jp/gogaku/gendaieigo/index.html
     - 音声 https://www.nhk.or.jp/radio/ondemand/detail.html?p=7512_01
 - 内部のスピーカー音声を入力として得るデバイスをインストールする
-  - Soundflowerをダウンロード https://github.com/mattingalls/Soundflower/releases
-  - install時にデバイスに直結するので、「設定を許可しろ」と設定画面が出て、一旦インストールは失敗してしまう。
-  - 設定画面に表示されている「設定を許可」ボタン（そんな感じ。忘れた）をクリックして、設定を有効化するためにmacをrebootする
-  - reboot後は正常にインストールできるはず
+  - BlackHole-2chをインストールする
+  - https://github.com/ExistentialAudio/BlackHole
+```
+brew install blackhole-2ch
+```
 - QuickTimeで録音する
-  - 設定->サウンドの出力は、通常内部スピーカーが指定されているが、それを「SoundFlower(2h)」に変更する
+  - 設定->サウンドの出力は、通常内部スピーカーが指定されているが、それを「BlackHole 2ch」に変更する
   - QuickTimeを起動し、ファイル->新規オーディオ収録を選択、すると「オーディオ収録」のUIが出る
-  - UI上でマイクをSoundFlower(2h)に変更し、録音ボタンを押して録音開始。
+  - UI上でマイクをBlackHole 2chに変更し、録音ボタンを押して録音開始。
   - QuickTimeのスピーカーはOFFのままで
   - ダイアログを何度も聴く流れにしたいので、録音中はそれを聞かないようにする。録音できているかは、音量インジケータでわかる
   - 録音しながら、聞く場合はサウンドの出力先を複合出力デバイスを登録する。録音もととしては、複合出力は選択しない（できないが）
 - 複合出力の登録
-  - アプリケーション/ユーティリティ/Audio MIDI設定.appを起動して、複合出力装置を追加、macのスピーカーと、SoundFlower(2h)を設定する
+  - アプリケーション/ユーティリティ/Audio MIDI設定.appを起動して、複合出力装置を追加、macのスピーカーと、BlackHole 2chを設定する
 - 録音後は、サウンドの出力先をmacの内蔵スピーカーに戻す
 - 何度も聞いて、練習する
   - Melissaプレイヤーが非常に優れている。特定部分をLoopしたり、再生速度を落としたりできる
