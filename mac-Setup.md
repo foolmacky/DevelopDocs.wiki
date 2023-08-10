@@ -1,3 +1,11 @@
+## ■mouseのカーソル速度遅すぎ問題
+macのカーソル速度は環境設定で設定するが、そのインジケーター範囲内ではカーソルの速度が遅すぎる！<br>
+なので、コンソールから設定する
+```
+defaults write "Apple Global Domain" com.apple.mouse.scaling 18
+//もっと早くてもいいかもしれない
+```
+
 ## ■homebrewについて
 macにOSSをインストールする場合、gitから取得してmakeする場合とhomebrewを使う場合があるが、同じソフトウエアでも両者は導入先や管理が異なっている。<br>
 なので、homebrewを使って入れたものはupdateもhomebrewを使うなど、混在させ無いほうがいい。
