@@ -2,7 +2,7 @@
 macのカーソル速度は環境設定で設定するが、そのインジケーター範囲内ではカーソルの速度が遅すぎる！<br>
 なので、コンソールから設定する
 ```
-defaults write "Apple Global Domain" com.apple.mouse.scaling 18
+defaults write "Apple Global Domain" com.apple.mouse.scaling 20
 //もっと早くてもいいかもしれない
 ```
 
