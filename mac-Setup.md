@@ -5,6 +5,7 @@ macのカーソル速度は環境設定で設定するが、そのインジケ�
 defaults write "Apple Global Domain" com.apple.mouse.scaling 20
 //もっと早くてもいいかもしれない
 ```
+突然マウスカーソルの動きが不安定になり、スピードの設定がリセットされて「あれ」と思ったらUSB3-2アダプタ（純正）が死んだようだ
 
 ## ■homebrewについて
 macにOSSをインストールする場合、gitから取得してmakeする場合とhomebrewを使う場合があるが、同じソフトウエアでも両者は導入先や管理が異なっている。<br>
