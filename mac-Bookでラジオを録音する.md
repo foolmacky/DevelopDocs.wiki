@@ -7,6 +7,7 @@
   - ニュースで英語を勉強
     - スクリプト https://www.nhk.or.jp/gogaku/gendaieigo/index.html
     - 音声 https://www.nhk.or.jp/radio/ondemand/detail.html?p=7512_01
+    - スクリプトはかなり前のものまで掲載されていて、スクリプト内に音声のリンクもあり、音声が聞けるが、これは番組内でケインさんが聞き取りやすく発声してくれたもので、元のニュースそのものの音声ではない。
 - 内部のスピーカー音声を入力として得るデバイスをインストールする
   - BlackHole-2chをインストールする
   - https://github.com/ExistentialAudio/BlackHole
