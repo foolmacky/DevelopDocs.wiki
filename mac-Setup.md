@@ -132,6 +132,15 @@ export PYTHONPATH=/usr/local/lib/python3.8/site-packages:$PYTHONPATH
 
 ```
 * macOS montereyからrangerを最初に起動する際にxcodeによるbuildが行われ、数十秒待たされるようになった。そのあたりの仕組の変化はよくわかっていない。
+```
+//python3.9のlinkの場所は以下のようになっている
+/usr/local/bin/ranger
+-> /Applications/Xcode.app/Contents/Developer/usr/bin/python3
+-> /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/bin/python3
+
+python3
+-> /usr/bin/python3 : 物理ファイル
+```
 ## ■ rectangle
 インストール、keyバインディング設定<br>
 * cmd+1 - 4, 0(center), l(fullscreen)
