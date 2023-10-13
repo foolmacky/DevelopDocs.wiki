@@ -21,5 +21,5 @@ gpg --encrypt --recipient hogehoge@hoge.jp --trust-model always --output <出力
 gpg --list-keys
 
 //鍵削除
-gpg --delete-keys XXXXXXXX(list-keyで表示される長ーいID
+gpg --delete-keys XXXXXXXX(list-keysで表示される長ーいID
 ```
