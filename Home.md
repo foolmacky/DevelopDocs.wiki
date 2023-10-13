@@ -39,6 +39,7 @@ My documents for development.<br>
 - [Windows CustomPC by AMD Ryzen](https://github.com/foolmacky/DevelopDocs/wiki/Windows-CustomPC-by-AMD-Ryzen)
 ## ■ Others
 - [SSL証明書の作成](https://github.com/foolmacky/DevelopDocs/wiki/ssl%E8%A8%BC%E6%98%8E%E6%9B%B8%E3%81%AE%E4%BD%9C%E6%88%90)
+- [gpg鍵のあれこれ](https://github.com/foolmacky/DevelopDocs/wiki/gpg%E9%8D%B5%E3%81%AE%E3%81%82%E3%82%8C%E3%81%93%E3%82%8C)
 ## ■ macBook
 - [mac Setup](https://github.com/foolmacky/DevelopDocs/wiki/mac-Setup)
 - [macのローカル環境でメール送信のテストをする](https://github.com/foolmacky/DevelopDocs/wiki/mac%E3%81%AE%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E7%92%B0%E5%A2%83%E3%81%A7%E3%83%A1%E3%83%BC%E3%83%AB%E9%80%81%E4%BF%A1%E3%82%92%E3%83%86%E3%82%B9%E3%83%88%E3%81%99%E3%82%8B)
