@@ -5,21 +5,21 @@ node.jsのエンジンは、ブラウザ上のJavaScriptエンジンに寄せた
 - 長い時間かかる処理などは、処理を分割してtask化し、途中で描画などを処理させることが行われる
 ```
 //コードが実行される順番
-//1番目
+//1番目 taskとして処理
 
 setTimeout(() => {
-  //5番目
+  //5番目 taskとして処理されるcallback関数
 });
 
 Promise.resolve()
   .then(() => {
-    //3番目
+    //3番目 microtaskとして処理されるcallback関数
   })
   .then(() => {
-    //4番目
+    //4番目 microtaskとして処理されるcallback関数
   });
 
-//2番目
+//2番目 taskとして処理
 ```
 ## ■ 参考
 - event loop https://ja.javascript.info/event-loop#ref-1256
