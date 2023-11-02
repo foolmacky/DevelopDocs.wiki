@@ -6,20 +6,25 @@ node.jsのエンジンは、ブラウザ上のJavaScriptエンジンに寄せた
 ```
 //コードが実行される順番
 //1番目 taskとして処理
+f1(x);
 
 setTimeout(() => {
   //5番目 taskとして処理されるcallback関数
+  f5(x);
 });
 
 Promise.resolve()
   .then(() => {
     //3番目 microtaskとして処理されるcallback関数
+    f3(x);
   })
   .then(() => {
     //4番目 microtaskとして処理されるcallback関数
+    f4(x);
   });
 
 //2番目 taskとして処理
+f2(x);
 ```
 ## ■ 参考
 - event loop https://ja.javascript.info/event-loop#ref-1256
