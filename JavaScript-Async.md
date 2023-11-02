@@ -8,7 +8,7 @@ node.jsのエンジンは、ブラウザ上のJavaScriptエンジンに寄せた
 
 setTimeout(() => {
   //5番目
-}
+});
 
 Promise.resolve()
   .then(() => {
