@@ -26,7 +26,7 @@ Promise.resolve()
 //2番目 taskとして処理
 f2();
 ```
-<img width="907" alt="スクリーンショット 2023-11-03 3 01 56" src="https://github.com/foolmacky/DevelopDocs/assets/67369945/fbaf7b23-aa14-460c-84a1-5da2c55c0b30">
+<img width="907" alt="スクリーンショット 2023-11-03 19 56 02" src="https://github.com/foolmacky/DevelopDocs/assets/67369945/dd4ddc6d-dccd-4ab5-993f-fc7b79bf77cf">
 
 ## ■ 参考
 - event loop https://ja.javascript.info/event-loop#ref-1256
