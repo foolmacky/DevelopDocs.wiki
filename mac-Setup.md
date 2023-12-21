@@ -141,6 +141,10 @@ export PYTHONPATH=/usr/local/lib/python3.8/site-packages:$PYTHONPATH
 python3
 -> /usr/bin/python3 : 物理ファイル
 ```
+ごちゃごちゃしてきてあれだが、
+* rangerの起動スクリプトはdeveloper toolの下のpython3を指定
+* rangerのライブラリの格納場所をPYTHONPATH環境変数で指定
+で一旦はゆくことにする。
 ## ■ rectangle
 インストール、keyバインディング設定<br>
 * cmd+1 - 4, 0(center), l(fullscreen)
