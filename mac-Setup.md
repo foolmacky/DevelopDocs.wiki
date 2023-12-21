@@ -230,6 +230,8 @@ Upload flows: 16
 Download flows: 12
 Responsiveness: High (1616 RPM)
 ```
+## ■macOS Sonoma　UPDATE
+* 個人的に嬉しかったのは、FEPのモードが変わるときに、入力箇所に小さなバルーンが表示されることだ。すごく細かいことだけど、嬉しい。
 
 ## ■その他
 * nortonのアップデートとかを実行すると、ネットワークが何故か不安定になる。再起動しないと解消されない<br>
@@ -237,3 +239,4 @@ Responsiveness: High (1616 RPM)
 * アクティビティモニタでprocessをkillするか、macを再起動すれば状況は解消される
 * 何故かnortonのプロセスがCPUを浪費する状況が改善されないので、こちらの手順から再インストールを実施
   * https://support.norton.com/sp/ja/jp/home/current/solutions/v117027269
+* その後一旦nortonはシステムから削除した
