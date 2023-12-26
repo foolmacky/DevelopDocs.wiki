@@ -147,6 +147,15 @@ git push origin v1.0.1
 ```
 git log --online upstream/master
 ```
+- localの別のブランチから特定のコミット内容を取り込む
+```
+//cherry-pickコマンドを使う
+//git logで取り込みたいコミットのコミットIDを確認
+//取り込み先のブランチにcheckout
+git cherry-pick <コミットID>
+git log
+//取り込まれていることを確認
+```
 ## ■ PRのコンフリクトに対する対応
 - githubのUI上で行ってもいいのだが、localでconflict対応して、pushするほうがベターだと思う
 - masterブランチを最新にアップデートして、それを競合している作業ブランチにmergeする
