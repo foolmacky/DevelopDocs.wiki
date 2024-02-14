@@ -81,3 +81,4 @@ DESCRIPTION
        Note: If System Integrity Protection is enabled, these environment variables are ignored when executing binaries protected by
        System Integrity Protection.
 ```
+- golangを最新にしても状況は変わらない。またLinuxではこの現象は起きていない。macOS固有の問題なのでは？
