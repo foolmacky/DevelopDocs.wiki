@@ -6,7 +6,7 @@ dyld[6098]: Library not loaded: @rpath/libclntsh.dylib.19.1
 ```
 - Oracleのクライアントライブラリをロードするときに失敗しているが、ライブラリ自体はlinkとして/usr/local/lib以下に配置されている
 - dyldはデフォルトで特に指定無くても、この場所を参照するはずで、わざわざバイナリにLC_RPATHを設定したりはしていない
-- go testでコンパイルされる実行ファイルは/private/var/folders/zs/*/T/go-build*/b001/<package名>.test として一時的に生成されるので、無理やりコピーして中を見てみる
+- go testでコンパイルされる実行ファイルは/private/var/folders/zs/\*/T/go-build\*/b001/<package名>.test として一時的に生成されるので、無理やりコピーして中を見てみる
 ```
 otool -l hogehoge | less
 Load command 12
