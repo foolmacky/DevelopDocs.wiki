@@ -59,3 +59,25 @@ Load command 18
           cmd LC_RPATH
       cmdsize 48
          path /Library/Oracle/instantclient_19_8 (offset 12)
+```
+## ■ 原因は何だ？
+- どうも、macOSのSIPの不具合ではないかと思われる
+- https://developer.apple.com/forums/thread/737920
+- SIPは本来的にdyldの動作に影響をあたえる。
+```
+NAME
+       dyld - the dynamic linker
+
+SYNOPSIS
+       DYLD_FRAMEWORK_PATH
+       DYLD_FALLBACK_FRAMEWORK_PATH
+       DYLD_VERSIONED_FRAMEWORK_PATH
+       DYLD_LIBRARY_PATH
+       DYLD_FALLBACK_LIBRARY_PATH
+         (省略)
+
+DESCRIPTION
+       The dynamic linker (dyld) checks the following environment variables during the launch of each process.
+       Note: If System Integrity Protection is enabled, these environment variables are ignored when executing binaries protected by
+       System Integrity Protection.
+```
