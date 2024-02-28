@@ -195,6 +195,7 @@ git rebase master
 git add -u
 git status
 git rebase --continue
+//コンフリクトを修正したファイルのコミットのためにコメントを要求される
 
 //必要回数繰り返す。不要な更新はskipすることもできる
 //successが表示されたら、originにpushする。すでにPRを上げている場合は、-forceオプションを付けないと、pushできない
