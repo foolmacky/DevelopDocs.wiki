@@ -13,6 +13,7 @@ My documents for development.<br>
 - [golang tips](https://github.com/foolmacky/DevelopDocs/wiki/golang-tips)
 - [golang reflect](https://github.com/foolmacky/DevelopDocs/wiki/golang-reflect)
 - [macOS sonomaのSIPのバグとgolang test実行トラブル](https://github.com/foolmacky/DevelopDocs/wiki/macOS-sonoma%E3%81%AESIP%E3%81%AE%E3%83%90%E3%82%B0%E3%81%A8golang-test%E5%AE%9F%E8%A1%8C%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB)
+- [linterのチェックについて](https://github.com/foolmacky/DevelopDocs/wiki/linter%E3%81%AE%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 ## ■ Rust
 - [Rust Setup](https://github.com/foolmacky/DevelopDocs/wiki/Rust-setup)
 - [Rust trait](https://github.com/foolmacky/DevelopDocs/wiki/Rust-trait)
