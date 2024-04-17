@@ -7,8 +7,10 @@
 ## ■ SQL Plusの変数
 - defineコマンドを使って設定する変数。参照するには変数名に\&をつけて使う。単純なスクリプト・ソースの置換機能に過ぎないため、SQLの中で、文字列変数として利用するには参照の前後にクオーテーションをつけなくてはならない。
 ```
+def table_name=scot
 def temp=12
 select * from scot where month = '&temp';
+select * from &table_name where month = '&temp';
 ```
 - 値に再度代入するのもdefineコマンドを使う。
 - この変数はPL/SQLブロックでもそのまま参照することができ、使い方もSQL Plusレイヤーと同じ。ただし、PL/SQLレイヤーでは値を更新することはできない。
