@@ -28,6 +28,7 @@ begin
     end loop;
     :v_table_name := '&table_name';
     dbms_output.put_line(:v_table_name || ' executed.');
+    dbms_output.put_line('&table_name' || ' executed.');
     end;
 /
 
