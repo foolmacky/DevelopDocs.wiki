@@ -22,3 +22,14 @@
 - Blackhole loopbackドライバのインストール。なぜかberewコマンドではエラーになってしまうので、dmgパッケージをダウンロードしてインストール
 - Melissaのインストール
 ## ■ ここでなぜかOSを最新版にアップデート
+- このタイミングでパッケージのダウンロードが完了したようで、アラートが出た。
+- apple IDとパスワードを入力が求められる
+- developerサイトから、XCode15.3, command line tools for XCode15.3をダウンロードしてインストール。これらはvimのコンパイルに必要。
+## ■ アプリケーション導入の続き
+- vimの最新版をcloneし、make, make installで導入
+- vim-plugの導入 これ以外のプラグイン類は、すべてvim-plugの設定で自動で導入される
+- vimrcを現行PCから持ってきて、Plug installを実行して設定
+- rangerをgit hubからcloneして make install。現行PCから設定ファイルを移植。
+  - 設定ファイルを出力するコマンドを打ったところ、エラーがでてrangerが起動できなくなった。再度make installをした
+  - .zshrcのPYTHONPATHの設定のpythonのバージョンが古い事に気がついたので、rangerのインストールログ・ファイルをみて、どのディレクトリのsite-packageに入れているか確認して更新。現在は3.9だ
+- 英語学習でpower pointではなくKeynoteを使っていこうと思うので、こちらでドキュメントのテンプレート設定を行う。
