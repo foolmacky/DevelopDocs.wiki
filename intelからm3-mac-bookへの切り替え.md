@@ -33,3 +33,21 @@
   - 設定ファイルを出力するコマンドを打ったところ、エラーがでてrangerが起動できなくなった。再度make installをした
   - .zshrcのPYTHONPATHの設定のpythonのバージョンが古い事に気がついたので、rangerのインストールログ・ファイルをみて、どのディレクトリのsite-packageに入れているか確認して更新。現在は3.9だ
 - 英語学習でpower pointではなくKeynoteを使っていこうと思うので、こちらでドキュメントのテンプレート設定を行う。
+- PowerPointのライセンス確認とインストール
+  - https://account.microsoft.com/accountにアクセス。iPhoneのAuthenticatorの認証を求められる
+  - service and subscription -> PowerPoint Install
+- Github copilotの設定
+  - plugin for vimのインストール https://github.com/github/copilot.vim
+  - node.jsを使うので、nodebrewを使って安定版をインストール
+  - vim上で:Copilot setup -> ブラウザでのコード入力で認証完了
+  - Copilotを有効にしたことで、普通のテキスト入力でも補完が効くようになった
+  - Rustの設定が.zshrcでエラーになっていたので、一旦コメントアウト
+- thunderbirdの移植
+  - profileの移植(設定、保存メール) https://support.mozilla.org/ja/kb/moving-thunderbird-data-to-a-new-computer
+- vimランチャースクリプトの移植
+  - /usr/bin/vim (system default vim)を使っていて、rangerとかで起動するvimと異なっている
+  - 直接path指定すればいいことがわかったので、修正したが、署名ができないというエラーで保存できないので、新たにスクリプトを作成
+  - アイコンを「情報」ウインドウで貼り付けて設定
+- ドキュメントデータの移行（思ったより大量にあった）
+- PowerPointテンプレートの移行
+- LibreOfficeのインストール（表計算、wordを使う)
