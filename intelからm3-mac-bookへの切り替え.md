@@ -54,6 +54,7 @@
 - PowerPointテンプレートの移行
 - LibreOfficeのインストール（表計算、wordを使う)
 - zoomのクライアントのインストール&サインイン https://zoom.us/ja/download#client_4meeting
+  - 環境設定から、背景、アイコンなどの設定
 ## ■ デバイスの追加設定
 - ディスプレイの接続設定
 - マウスカーソルの移動速度遅すぎ問題設定
