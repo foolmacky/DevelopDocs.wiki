@@ -16,6 +16,7 @@
 - ドックの整理
 - Cicaフォントのインストール https://github.com/miiton/Cica
 - トラックパッドの自動拡大機能設定のOFF
+- Finderのファイル拡張子の表示オプションをONにする。Finder->環境設定->詳細から
 ## ■ アプリケーションの導入
 - iTerm2のインストール。profileの移行については、現行PCで「環境設定」「General」「Preference」で「Road preference from a custom folder」を指定し、「save now」ボタンを押して、現在の設定をファイル出力、それを新PCに持っていって設置
 - zshの設定ファイルの移行
@@ -52,6 +53,7 @@
 - ドキュメントデータの移行（思ったより大量にあった）
 - PowerPointテンプレートの移行
 - LibreOfficeのインストール（表計算、wordを使う)
+- zoomのクライアントのインストール&サインイン https://zoom.us/ja/download#client_4meeting
 ## ■ デバイスの追加設定
 - ディスプレイの接続設定
 - マウスカーソルの移動速度遅すぎ問題設定
