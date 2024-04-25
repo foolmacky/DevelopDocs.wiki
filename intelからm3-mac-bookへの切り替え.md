@@ -17,6 +17,9 @@
 - Cicaフォントのインストール https://github.com/miiton/Cica
 - トラックパッドの自動拡大機能設定のOFF
 - Finderのファイル拡張子の表示オプションをONにする。Finder->環境設定->詳細から
+- Finderをすべてのデスクトップ共有にする
+- デスクトップの自動並べ替えをOFFにする
+- F1-12キーを通常のファンクションKEYとして使う
 ## ■ アプリケーションの導入
 - iTerm2のインストール。profileの移行については、現行PCで「環境設定」「General」「Preference」で「Road preference from a custom folder」を指定し、「save now」ボタンを押して、現在の設定をファイル出力、それを新PCに持っていって設置
 - zshの設定ファイルの移行
