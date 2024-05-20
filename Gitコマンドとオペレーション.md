@@ -38,6 +38,12 @@ git remote set-url origin [new URL]
 //更新履歴
 git log --graph
 
+//コミットの更新内容を見る
+git show [commit ID]
+
+//コミットの差分内容を見る
+git diff [commit ID] [commit ID]
+
 //remoteの他人のブランチを指定してローカルに取得する場合
 git clone -b [branch name] git@github.com:[他の誰か]/hoge.git -b [branch name]
 
