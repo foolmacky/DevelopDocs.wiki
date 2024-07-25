@@ -121,3 +121,15 @@ fileformat=unix
 ```
 :%s/ \+/ /g
 ```
+
+## ■改行などを表示したい
+```
+.vimrcに表示するキャラクタを設定
+set listchars=tab:»-,trail:-,eol:↲,extends:»,precedes:«,nbsp:%
+
+:set list コマンドで表示される
+解除するには:set nolist コマンドを打つ
+```
+
+## ■色の設定
+どのハイライトグループがどのようにハイライトされているかは :highlight コマンドを引数なしで起動することで確認できる
