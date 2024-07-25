@@ -14,10 +14,11 @@ find ./*.txt | xargs -L 100 sudo rm -f
 //-t 実際に実行されるコマンドを表示する
 ```
 ```
-//128通りのスクリプトを64並列のアクセスで３回繰り返す
+//あらかじめ用意した128通りのスクリプト(insert*.sq)をPパラメータにより64並列のアクセスで３回繰り返す
+//この場合DBのセッション数は最大64となる
 for i in `seq 0 2`
 do
     echo loop $1
-    seq 0 128 | xargs -I{} -P 64 sqlplus -S hoge/pass@ORACLE @insert{}.sql
+    seq 0 128 | xargs -I{} -P 64 sqlplus -S hoge/<pass>@ORACLE @insert{}.sql
 done
 ```
