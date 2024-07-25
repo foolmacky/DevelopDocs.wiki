@@ -93,3 +93,31 @@ vim -b hoge.txt
 http://github.com/vim-jp/issues/issues/152<br>
 テキストファイルの仕様としては、必ず最後に終端コードが必要<br>
 https://hiroakiuno.hatenablog.com/entry/20070409/p1
+
+## ■改行コードを入力する
+```
+:%s/,/^M/g
+//ctrl+V ctrl+Mと打鍵する
+
+//改行コードのモードの確認、設定
+:set ff?
+fileformat=unix
+
+:set ff=dos
+//dos形式に変更
+```
+検索条件としては\nと普通に入れればOK
+
+## ■行削除
+```
+:g/^$/d
+//空行の削除
+```
+
+## ■選択範囲にのみ対する編集など
+最初に範囲選択して、「:」を打鍵し、g, sコマンドを打つ
+
+## ■複数のスペースを一つに
+```
+:%s/ \+/ /g
+```
