@@ -21,7 +21,7 @@ https://ryskosn.hatenadiary.com/entry/20130606/1370530393
 * ビデオカードの電源を接続するのを忘れないように。今回最初忘れて起動しなくて焦った
 ## ■Windows11 ready状態にセットアップする
 * UEFI BIOS（現在ではデフォルトでそうなると思う）
-* TMP2.0の設定をBIOSから行う
+* TPM2.0の設定をBIOSから行う
 * Secure Boot の設定をBIOSから行う（必要があれば）
 * 結果以前公開されていたWinows11 ready確認アプリケーションで「install可」となった
 * 今回から「microsoft accountを使ってPCにログインする」形態になった。なので、ログインパスワードはPINという秘密鍵の認証パスワードになる
