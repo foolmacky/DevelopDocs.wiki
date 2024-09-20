@@ -24,3 +24,9 @@ do
     seq 0 128 | xargs -I{} -P 64 sqlplus -S hoge/<pass>@ORACLE @insert{}.sql
 done
 ```
+## ■ rsync
+- scpはいつの間にか非推奨になっていた
+- rsyncはリンクをそのままの状態で転送できるので、いいかも
+```
+rsync -av from/ hoge@hoge.server.jp:/home/hoge/dest/
+```
