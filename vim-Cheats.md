@@ -136,5 +136,9 @@ set listchars=tab:»-,trail:-,eol:↲,extends:»,precedes:«,nbsp:%
 
 ## ■文字コードの違いから化けているファイルを、文字コードを指定して開き直す
 ```
+//現在の文字コードを確認
+:set enc?
+
 :e ++enc=文字コード
 //文字コードのバリエーション: iso-2022-jp euc-jp sjis utf-8
+```
