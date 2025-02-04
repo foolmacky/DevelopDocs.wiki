@@ -142,3 +142,11 @@ set listchars=tab:»-,trail:-,eol:↲,extends:»,precedes:«,nbsp:%
 :e ++enc=文字コード
 //文字コードのバリエーション: iso-2022-jp euc-jp sjis utf-8
 ```
+## ■タブ<=>スペースに全体置換
+```
+//2回コマンドを打つ
+//それ以降の編集でタブキーを使ったときにも、その設定が使われる
+//tab -> space
+:set et
+:ret
+```
