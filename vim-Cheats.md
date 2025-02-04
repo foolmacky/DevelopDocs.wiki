@@ -149,4 +149,7 @@ set listchars=tab:»-,trail:-,eol:↲,extends:»,precedes:«,nbsp:%
 //tab -> space
 :set et
 :ret
+//space -> tab
+:set noet
+:ret!
 ```
