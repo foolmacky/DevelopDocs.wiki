@@ -284,3 +284,17 @@ git grep <検索文字列>
 git push --force upstream master
 ```
 - [（参考）Git - ブランチとは](https://git-scm.com/book/ja/v2/Git-%E3%81%AE%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E6%A9%9F%E8%83%BD-%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E3%81%A8%E3%81%AF)
+## ■ 他のブランチから、履歴を伴わず更新を取得する
+- git restore を使う
+- 参照元ブランチでindexに入っているファイルのみが対象となる。(当然)削除されているファイルがあると、削除される
+```
+//全てのファイルを取得する場合
+git restore --source <ブランチ名> .
+
+//ファイルを指定する場合
+git restore --source <ブランチ名> hello.c
+
+//このコマンドはカレントブランチのindexを更新しないので、git statusで確認の上、add & commitが必要
+git status
+git add .....
+```
