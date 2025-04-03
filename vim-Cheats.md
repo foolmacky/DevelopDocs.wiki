@@ -140,7 +140,10 @@ set listchars=tab:»-,trail:-,eol:↲,extends:»,precedes:«,nbsp:%
 :set enc?
 
 :e ++enc=文字コード
-//文字コードのバリエーション: iso-2022-jp euc-jp sjis utf-8
+//文字コードのバリエーション: iso-2022-jp euc-jp sjis utf-8 cp932
+
+//ファイルの文字コードを確認
+:set fenc?
 ```
 ## ■タブ<=>スペースに全体置換
 ```
