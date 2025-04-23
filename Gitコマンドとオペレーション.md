@@ -294,6 +294,9 @@ git restore --source <ブランチ名> .
 //ファイルを指定する場合
 git restore --source <ブランチ名> hello.c
 
+//ディレクトリを指定する場合
+git restore --source <ブランチ名> directory/
+
 //このコマンドはカレントブランチのindexを更新しないので、git statusで確認の上、add & commitが必要
 git status
 git add .....
