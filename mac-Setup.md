@@ -146,6 +146,34 @@ python3
 * rangerの起動スクリプトはdeveloper toolの下のpython3を指定
 * rangerのライブラリの格納場所をPYTHONPATH環境変数で指定
 で一旦はゆくことにする。
+## ■ yazi
+* rustで開発されたrangerライクなCI File Manager
+* https://yazi-rs.github.io/
+* brewでインストールするが、付帯パッケージのいくつかは自分の用途から省いた。ドキュメントにfileコマンドが必要とあるが、unix系OSではあらかじめあるので気にしなくて良い
+* 設定についてzennのこの記事が非常に参考になった https://zenn.dev/kabec_dev/articles/9deed65b6b6519
+* 導入したプラグインは full-border, smart-enter https://github.com/yazi-rs/plugins
+* flavorとしてカプチーノモカを選択、導入 https://github.com/yazi-rs/flavors
+さすがネイティブ実行ファイル。非常に高速
+.zshrcへの追加設定
+```
+[ -n "$YAZI_LEVEL" ] && PROMPT="%B%F{red}Y $PROMPT"
+
+yazi() {
+	if [ -z "$YAZI_LEVEL" ]; then
+		/opt/homebrew/bin/yazi "$@"
+	fi
+}
+
+function y() {
+	local tmp="$(mktemp -t "yazi-cwd.XXXXXX")" cwd
+	yazi "$@" --cwd-file="$tmp"
+	if cwd="$(command cat -- "$tmp")" && [ -n "$cwd" ] && [ "$cwd" != "$PWD" ]; then
+		builtin cd -- "$cwd"
+	fi
+	rm -f -- "$tmp"
+}
+```
+
 ## ■ rectangle
 インストール、keyバインディング設定<br>
 * cmd+1 - 4, 0(center), l(fullscreen)
