@@ -147,13 +147,12 @@ python3
 * rangerのライブラリの格納場所をPYTHONPATH環境変数で指定
 で一旦はゆくことにする。
 ## ■ yazi
-* rustで開発されたrangerライクなCI File Manager
+* rustで開発されたrangerライクなCI File Manager。さすがネイティブ実行ファイル。非常に高速
 * https://yazi-rs.github.io/
 * brewでインストールするが、付帯パッケージのいくつかは自分の用途から省いた。ドキュメントにfileコマンドが必要とあるが、unix系OSではあらかじめあるので気にしなくて良い
 * 設定についてzennのこの記事が非常に参考になった https://zenn.dev/kabec_dev/articles/9deed65b6b6519
 * 導入したプラグインは full-border, smart-enter https://github.com/yazi-rs/plugins
 * flavorとしてカプチーノモカを選択、導入 https://github.com/yazi-rs/flavors
-さすがネイティブ実行ファイル。非常に高速
 .zshrcへの追加設定
 ```
 [ -n "$YAZI_LEVEL" ] && PROMPT="%B%F{red}Y $PROMPT"
@@ -173,6 +172,7 @@ function y() {
 	rm -f -- "$tmp"
 }
 ```
+* pythonのゴニョゴニョから開放されるのが嬉しい
 
 ## ■ rectangle
 インストール、keyバインディング設定<br>
