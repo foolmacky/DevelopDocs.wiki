@@ -153,7 +153,7 @@ python3
 * 設定についてzennのこの記事が非常に参考になった https://zenn.dev/kabec_dev/articles/9deed65b6b6519
 * 導入したプラグインは full-border, smart-enter https://github.com/yazi-rs/plugins
 * flavorとしてカプチーノモカを選択、導入 https://github.com/yazi-rs/flavors
-.zshrcへの追加設定
+* .zshrcへの追加設定
 ```
 [ -n "$YAZI_LEVEL" ] && PROMPT="%B%F{red}Y $PROMPT"
 
