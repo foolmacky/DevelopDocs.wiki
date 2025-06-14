@@ -16,28 +16,63 @@ macにOSSをインストールする場合、gitから取得してmakeする場�
 普通にダウンロードして、導入。<br>
 color設定、右クリックにpaste設定<br>
 macOSをアップデートしたときなど、iTerm2のドックアイコンを右クリックして、windowのprofile作成メニューが出ないことがあるが、明示的に再度再起動すると出るようになる
-## 現在の.zshrc
+## ■ 現在の.zshrc
 ```
-export PATH=$HOME/.nodebrew/current/bin:$HOME/.cargo/bin:$HOME/go/bin:$PATH
-export RUSTC_ROOT="$(rustc --print sysroot)"
-export RUST_SRC_PATH="${RUSTC_ROOT}/lib/rustlib/src/rust/src"
+export PATH=$HOME/.nodebrew/current/bin:$HOME/.cargo/bin:$HOME/go/bin:$HOME/bin:$PATH
+export PYTHONPATH=/usr/local/lib/python3.9/site-packages:$PYTHONPATH
+#export RUSTC_ROOT="$(rustc --print sysroot)"
+#export RUST_SRC_PATH="${RUSTC_ROOT}/lib/rustlib/src/rust/src"
+export CHATGPT_API_KEY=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
 
 PROMPT="%B%F{051}%n > %f%b"
-[ -n "$RANGER_LEVEL" ] && PROMPT="%B%F{red}R $PROMPT"
-ranger() {
-	if [ -z "$RANGER_LEVEL" ]; then
-		/usr/local/bin/ranger "$@"
-	fi
-}
+[ -n "$YAZI_LEVEL" ] && PROMPT="%B%F{red}Y $PROMPT"
+#yazi() {
+#	if [ -z "$YAZI_LEVEL" ]; then
+#		/opt/homebrew/bin/yazi "$@"
+#	fi
+#}
 
-alias rng=ranger
 alias ls='ls -G'
 
 bindkey -v
-bindkey '^P' history-beginning-search-backward
-bindkey '^N' history-beginning-search-forward
 
 if which plenv > /dev/null; then evel "$(plenv init - zsh)"; fi
+
+function y() {
+	local tmp="$(mktemp -t "yazi-cwd.XXXXXX")" cwd
+	yazi "$@" --cwd-file="$tmp"
+	if cwd="$(command cat -- "$tmp")" && [ -n "$cwd" ] && [ "$cwd" != "$PWD" ]; then
+		builtin cd -- "$cwd"
+	fi
+	rm -f -- "$tmp"
+}
+
+
+### Added by Zinit's installer
+if [[ ! -f $HOME/.local/share/zinit/zinit.git/zinit.zsh ]]; then
+    print -P "%F{33} %F{220}Installing %F{33}ZDHARMA-CONTINUUM%F{220} Initiative Plugin Manager (%F{33}zdharma-continuum/zinit%F{220})…%f"
+    command mkdir -p "$HOME/.local/share/zinit" && command chmod g-rwX "$HOME/.local/share/zinit"
+    command git clone https://github.com/zdharma-continuum/zinit "$HOME/.local/share/zinit/zinit.git" && \
+        print -P "%F{33} %F{34}Installation successful.%f%b" || \
+        print -P "%F{160} The clone has failed.%f%b"
+fi
+
+source "$HOME/.local/share/zinit/zinit.git/zinit.zsh"
+autoload -Uz _zinit
+(( ${+_comps} )) && _comps[zinit]=_zinit
+
+# Load a few important annexes, without Turbo
+# (this is currently required for annexes)
+zinit light-mode for \
+    zdharma-continuum/zinit-annex-as-monitor \
+    zdharma-continuum/zinit-annex-bin-gem-node \
+    zdharma-continuum/zinit-annex-patch-dl \
+    zdharma-continuum/zinit-annex-rust
+zinit light zsh-users/zsh-completions
+zinit light zsh-users/zsh-autosuggestions
+zinit light zsh-users/zsh-syntax-highlighting
+
+### End of Zinit's installer chunk
 ```
 iTermを最初に起動したときに常に日本語入力がONになってしまうのを英数キーをスクリプト入力して防ぐ。環境設定のprofile/Send text at startに以下のスクリプトを入れる
 ```
