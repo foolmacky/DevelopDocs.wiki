@@ -30,3 +30,7 @@ done
 ```
 rsync -av from/ hoge@hoge.server.jp:/home/hoge/dest/
 ```
+## ■ zinit
+- z-shell promptを強化するプラグイン
+- https://github.com/zdharma-continuum/zinit#install
+- zinit対応のプラグイン3本を追加インストール。設定を.zhrcに追記し、読み込むことで自動でインストールされる
