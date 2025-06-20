@@ -34,3 +34,8 @@ rsync -av from/ hoge@hoge.server.jp:/home/hoge/dest/
 - z-shell promptを強化するプラグイン
 - https://github.com/zdharma-continuum/zinit#install
 - zinit対応のプラグイン3本を追加インストール。設定を.zhrcに追記し、読み込むことで自動でインストールされる
+
+## ■ eza
+- lsを置き換えるコマンド。zshrcでエイリアス設定。
+- https://github.com/eza-community/eza
+- color schemeでカラー設定を行える
