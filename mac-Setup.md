@@ -210,6 +210,7 @@ function y() {
 * pythonのゴニョゴニョから開放されるのが嬉しい
 * 最終的にyazi内からでもyaziを起動できるようにして、vim の:termコマンドからyaziを起動し、ファイルを辿れるようにした
 * flavor機能を使って色指定する場合、theme.tomlには[flavor]の項目以外は記載してはいけない形になったようで、yaziをupdateした際にデフォルトの色設定に戻ってしまった。なので、theme.tomlの[flavor]以降の記述をすべてコメントアウトした
+* cappuccinはyazi以外にも同じ雰囲気で様々なツールの色指定をするプロジェクト https://github.com/catppuccin/yazi/tree/main
 
 ## ■ rectangle
 インストール、keyバインディング設定<br>
