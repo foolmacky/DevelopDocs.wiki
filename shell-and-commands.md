@@ -39,3 +39,7 @@ rsync -av from/ hoge@hoge.server.jp:/home/hoge/dest/
 - lsを置き換えるコマンド。zshrcでエイリアス設定。
 - https://github.com/eza-community/eza
 - color schemeでカラー設定を行える
+
+## ■ fd
+- find を置き換えるコマンド
+- https://github.com/sharkdp/fd
