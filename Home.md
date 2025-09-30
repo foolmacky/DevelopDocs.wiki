@@ -37,6 +37,7 @@ My documents for development.<br>
 - [vim Setup](https://github.com/foolmacky/DevelopDocs/wiki/vim-Setup)
 - [vimrc](https://github.com/foolmacky/DevelopDocs/wiki/vimrc-now)
 - [github copilot on vim](https://github.com/foolmacky/DevelopDocs/wiki/github-copilot-on-vim)
+- [local LLM でのコード補完](https://github.com/foolmacky/DevelopDocs/wiki/Local-LLM%E3%81%AB%E3%82%88%E3%82%8B%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E8%A3%9C%E5%AE%8C)
 ## ■ChatGPT
 - [ChatGPT javascript application](https://github.com/foolmacky/DevelopDocs/wiki/ChatGPT-javascript-application)
 ## ■ Windows Custom PC by AMD Ryzen
