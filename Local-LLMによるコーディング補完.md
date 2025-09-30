@@ -48,3 +48,4 @@ let g:llama_config = { 'show_info': 0 }
 highlight default llama_hl_hint guifg=#00fa9a ctermfg=215
 //guifgの方が対象
 ```
+* llama.cppを使って複数ファイルを編集していたら、初めてmac bookのファンが回った(^^;
