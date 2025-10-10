@@ -16,6 +16,8 @@ git clone https://github.com/hoge/hoge
 
 //ごちゃごちゃしてわけわかになったら、再度矯正取得・更新
 git checkout master && git fetch upstream && git reset --hard upstream/master && git push origin master
+or
+git checkout main && git fetch upstream && git reset --hard upstream/main && git push origin main
 
 //カレントブランチ(master以外でもOK)からブランチを作成する
 git checkout -b [branch name]
