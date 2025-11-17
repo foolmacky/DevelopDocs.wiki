@@ -81,7 +81,6 @@ osascript -e 'tell application "System Events" to key code 102'
 ## ■karabinerElement
 ダウンロードして導入<br>
 設定はcaps lock -> 左ctrl<br>
-右option -> command<br>
 サイトからテンプレートを導入してctrl+{ -> ESC
 
 ## ■symantec norton
@@ -187,6 +186,14 @@ python3
 * brewでインストールするが、付帯パッケージのいくつかは自分の用途から省いた。ドキュメントにfileコマンドが必要とあるが、unix系OSではあらかじめあるので気にしなくて良い
 * 設定についてzennのこの記事が非常に参考になった https://zenn.dev/kabec_dev/articles/9deed65b6b6519
 * 導入したプラグインは full-border, smart-enter https://github.com/yazi-rs/plugins
+* 更に"o"コマンドに対してもsmart-enterを割り当てる
+```
+//~/.conf/yazi/keymap.tomlに追加
+[[mgr.prepend_keymap]]
+on = [ "o" ]
+run  = "plugin smart-enter"
+desc = "Enter the child directory, or open the file"
+```
 * flavorとしてカプチーノモカを選択、導入 https://github.com/yazi-rs/flavors
 * .zshrcへの追加設定
 ```
