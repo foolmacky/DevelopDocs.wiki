@@ -156,3 +156,14 @@ noremap <C-p> "0p
 * 長らくJerrybeansを使っていたが、doome-oneに切り替えた。
 * vim-plugの設定で導入可能
 * 背景色の透明化など、いくつかの設定を追加した
+
+## ■ vim & FEP
+* 日本語を入力している状態から、ESCで通常モードに戻った際に、日本語入力が自動的に解除されてほしいなぁと思っていたのだが、以前はわからなかったやり方があることがわかったので、設定した。
+* im-selectというコマンドでアルファベット入力に切り替えることができるので、insert modeが解除されたときに自動的にこのコマンドを実行するように設定する
+```
+//install
+brew tap daipeihust/tap && brew install im-select
+//vimrcで設定
+autocmd InsertLeave * :silent !/opt/homebrew/bin/im-select com.apple.keylayout.ABC
+```
+* 実際の切り替えには一瞬のタイムラグがあるので、その時にキーを打鍵したりしていると画面上に変換候補のポップアップが残ったりすることがあるが、きちんと動作する。とてもありがたい。開発された方にとても感謝。
