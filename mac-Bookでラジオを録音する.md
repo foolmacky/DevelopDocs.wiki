@@ -29,3 +29,6 @@ brew install blackhole-2ch
   - Melissaプレイヤーが非常に優れている。特定部分をLoopしたり、再生速度を落としたりできる
   - https://github.com/mosynthkey/Melissa
   - このソフトは楽器などの練習用に開発されたものだと思うが、英会話の学習でも最強だ。素晴らしい。開発者に感謝
+
+## ■ macでDVDを再生するときの注意
+- macの本体の左側のUSB-Cポートと右側のポートは仕様が異なるのか、右側のポートはDVDドライブを認識しない。
