@@ -104,82 +104,6 @@ gg : 一番上にスクロール
 - 視認性を高める等長フォントを導入して使う。自分はCicaを選択している
 - https://github.com/miiton/Cica
 
-## ■ranger
-sourceからinstall<br>
-```
-git clone https://github.com/ranger/ranger.git
-```
-.zshrcに設定を入れる
-```
-PROMPT="%B%F{051}%n > %f%b"
-[ -n "$RANGER_LEVEL" ] && PROMPT="%B%F{red}R $PROMPT"
-ranger() {
-	if [ -z "$RANGER_LEVEL" ]; then
-		/usr/local/bin/ranger "$@"
-	fi
-}
-
-alias rng=ranger
-alias ls ='ls -G'
-
-bindkey -v
-bindkey '^P' history-beginning-search-backward
-bindkey '^N' history-beginning-search-forward
-
-if which plenv > /dev/null; then evel "$(plenv init - zsh)"; fi
-```
-* rangerで予めEditorに紐付いていない拡張子のファイルは設定に追加することができる<br>
-  ~/.confing/ranger/rifle.confがない場合は、以下のコマンドを打つと、defaultの設定ファイルがコピーされるので、エントリを追記する
-```
-ranger --copy-config=rifle
-```
-* 設定は上の方の記述が優先されるので、「# Define the editor for non-text files + pager as last action」より上に、期待する設定を追加
-```
-ext mod = $EDITOR --"$@"
-```
-rangerはpythonのプログラムだが、macOSのpythonは2.7, developer toolをインストールすることでv3.xが別ディレクトリに導入される<br>
-rangerの起動スクリプト(\/usr\/local\/bin\/ranger)は developer toolの3.xを直接冒頭で指定して実行する形になっているが、ranger本体のライブラリの場所はdevelopper toolとことなっているため、import rangerでエラーが発生する<br>
-python3.8がどこをライブラリのimportパスに指定しているか調べて、ranger本体のディレクトリのsimbolic linkをそこに作成する
-```
-#!/Library/Developer/CommandLineTools/usr/bin/phthon3
-import sys
-print(sys.version)
-print(sys.path)
-
-#このスクリプトで表示されるpathのsite-packagesディレクトリの下にlinkを作成
-#ranger本体の場所
-/usr/local/lib/python3.8/site-packages/ranger
-```
-* あるいはrangerの起動スクリプトが指定しているpython3のパスにlinkを作成する
-```
-//error message
-ranger:2: /usr/local/bin/ranger: bad interpreter: /Library/Developer/CommandLineTools/usr/bin/python3: no such file or directory
-
-sudo ln -s /Library/Frameworks/Python.framework/Version/3.9/bin/python3 /Library/Developer/CommandLineTools/usr/bin/python3
-```
-* または別の対応法として、環境変数PYTHONPATHにrangerがインストールされているPATHを追加する
-```
-#macOSに導入されているpytho3を判定して、通常はこのディレクトリにインストールされる
-/usr/local/lib/python3.8/site-packages/ranger
-
-#.zshrcにエントリを追加
-export PYTHONPATH=/usr/local/lib/python3.8/site-packages:$PYTHONPATH
-
-```
-* macOS montereyからrangerを最初に起動する際にxcodeによるbuildが行われ、数十秒待たされるようになった。そのあたりの仕組の変化はよくわかっていない。
-```
-//python3.9のlinkの場所は以下のようになっている
-/usr/local/bin/ranger
--> /Applications/Xcode.app/Contents/Developer/usr/bin/python3
--> /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/bin/python3
-
-python3
--> /usr/bin/python3 : 物理ファイル
-```
-ごちゃごちゃしてきてあれだが、
-* rangerの起動スクリプトはdeveloper toolの下のpython3を指定
-* rangerのライブラリの格納場所をPYTHONPATH環境変数で指定
-で一旦はゆくことにする。
 ## ■ yazi
 * rustで開発されたrangerライクなCI File Manager。さすがネイティブ実行ファイル。非常に高速
 * https://yazi-rs.github.io/
@@ -306,6 +230,9 @@ Responsiveness: High (1616 RPM)
 ```
 ## ■macOS Sonoma　UPDATE
 * 個人的に嬉しかったのは、FEPのモードが変わるときに、入力箇所に小さなバルーンが表示されることだ。すごく細かいことだけど、嬉しい。
+
+## ■google日本語入力
+* 長い間intelバイナリだったが、ようやくapple silicon ネイティブになった。ロゼッタストーンともおさらばだ。
 
 ## ■その他
 * nortonのアップデートとかを実行すると、ネットワークが何故か不安定になる。再起動しないと解消されない<br>
